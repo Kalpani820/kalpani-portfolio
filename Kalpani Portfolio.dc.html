@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalpani Nimeshika — Senior UI/UX Engineer + Frontend Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#0C0C0B;color:#EDEBE4;font-family:'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;text-rendering:optimizeLegibility}
+::selection{background:#FF6B2C;color:#0C0C0B}
+a{color:inherit;text-decoration:none}
+a:hover{color:#FF6B2C}
+button{font-family:inherit}
+:focus-visible{outline:2px solid #FF6B2C;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</helmet>
+
+<nav aria-label="Primary" style="position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(calc(100% - 24px), 1040px);z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 7px 7px 20px;box-sizing:border-box;background:rgba(20,20,18,.74);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border:1px solid rgba(237,235,228,.10);border-radius:999px;overflow:hidden">
+  <a href="#top" aria-label="Kalpani Nimeshika — back to top" style="display:flex;align-items:baseline;gap:2px;color:#EDEBE4;font-weight:600;font-size:17px;letter-spacing:-.02em">Kalpani<span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:20px;color:#FF6B2C">N.</span></a>
+  <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+    <div style="display:flex;align-items:center;gap:2px">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
+        <a href="{{ n.href }}" style="padding:9px 14px;border-radius:999px;font-size:14px;color:{{ n.fg }};background:{{ n.bg }};transition:color .2s,background .2s">{{ n.label }}</a>
+      </sc-for>
+    </div>
+  </sc-if>
+  <a href="#contact" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#EDEBE4;color:#0C0C0B;font-size:14px;font-weight:500;transition:background .2s" style-hover="background:#FF6B2C;color:#0C0C0B"><span style="width:7px;height:7px;border-radius:50%;background:#1F9D55;box-shadow:0 0 0 3px rgba(31,157,85,.25)"></span>Let's talk</a>
+  <span ref="{{ barRef }}" aria-hidden="true" style="position:absolute;left:0;bottom:0;height:2px;width:100%;background:#FF6B2C;transform-origin:left;transform:scaleX(0)"></span>
+</nav>
+
+<header ref="{{ heroRef }}" id="top" data-screen-label="Hero" style="position:relative;display:grid;min-height:100vh;overflow:hidden;background:#0C0C0B">
+  <div aria-hidden="true" style="grid-area:1/1;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:124px clamp(20px,5vw,72px) 44px;box-sizing:border-box;min-height:100vh;background-color:#0A1424;background-image:linear-gradient(rgba(127,178,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(127,178,255,.11) 1px,transparent 1px);background-size:48px 48px;color:#7FB2FF;pointer-events:none">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.04em">
+      <div style="display:flex;flex-direction:column;gap:6px;outline:1px dashed rgba(127,178,255,.6);outline-offset:6px;padding:2px">
+        <span>&lt;Identity name="Kalpani Nimeshika" /&gt;</span>
+        <span style="opacity:.7">role: ui-ux-engineer + frontend-engineer</span>
+      </div>
+      <span style="outline:1px dashed rgba(127,178,255,.6);outline-offset:6px;padding:2px">status: "available" · remote | relocation</span>
+    </div>
+    <h1 style="margin:0;font-family:'Geist',sans-serif;font-weight:600;font-size:clamp(44px,7.4vw,128px);line-height:.94;letter-spacing:-.045em;color:transparent;-webkit-text-stroke:1px #7FB2FF">
+      <span style="position:relative;display:block;width:fit-content;outline:1px dashed rgba(127,178,255,.45)">I design the screen.<span style="position:absolute;left:0;top:-20px;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.06em;color:#7FB2FF;-webkit-text-stroke:0;white-space:nowrap">h1 › line · Geist 600 · 7.4vw / 0.94 · −0.045em</span></span>
+      <span style="position:relative;display:block;width:fit-content;outline:1px dashed rgba(127,178,255,.45)">Then I <em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.02em;-webkit-text-stroke:1px #FF9A6B">ship</em> it.<span style="position:absolute;right:0;bottom:-20px;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.06em;color:#FF9A6B;-webkit-text-stroke:0;white-space:nowrap">em · Instrument Serif Italic · accent/500</span></span>
+    </h1>
+    <div style="position:absolute;right:clamp(20px,5vw,72px);bottom:150px;width:min(400px,80%);font:400 12.5px/1.7 'Geist Mono',monospace;color:#9CC3FF;background:rgba(10,20,36,.85);border:1px solid rgba(127,178,255,.35);border-radius:12px;padding:16px 18px;white-space:pre-wrap">// hero.component.tsx
+export const Hero = () =&gt; (
+  &lt;Headline level={1} token="display/xl"&gt;
+    I design the screen.
+    Then I &lt;Em&gt;ship&lt;/Em&gt; it.
+  &lt;/Headline&gt;
+);
+// a11y  WCAG AA · contrast 16.4:1
+// handoff  null</div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:32px">
+      <div style="display:flex;flex-direction:column;gap:28px;max-width:540px">
+        <p style="margin:0;font-size:18px;line-height:1.6;color:rgba(127,178,255,.8);outline:1px dashed rgba(127,178,255,.45);outline-offset:4px">Five years turning UX into production-ready products across PropTech and FinTech — research, design systems, accessible UI, and the React / Angular code that ships it.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;font:500 12px/1 'Geist Mono',monospace">
+          <span style="padding:18px 22px;border:1px dashed #7FB2FF;border-radius:999px">&lt;Button variant="primary" /&gt;</span>
+          <span style="padding:18px 22px;border:1px dashed rgba(127,178,255,.6);border-radius:999px">&lt;Button variant="ghost" /&gt;</span>
+        </div>
+      </div>
+      <span style="font:500 12px/1.6 'Geist Mono',monospace;letter-spacing:.04em">grid 48 · 12 col · gutter clamp(20, 5vw, 72)</span>
+    </div>
+  </div>
+
+  <div style="grid-area:1/1;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:124px clamp(20px,5vw,72px) 44px;box-sizing:border-box;min-height:100vh;background:radial-gradient(900px 520px at 88% 110%, rgba(255,107,44,.13), transparent 62%), radial-gradient(700px 400px at 0% 0%, rgba(127,178,255,.05), transparent 60%), #0C0C0B;-webkit-mask-image:radial-gradient(circle var(--r,0px) at var(--mx,50%) var(--my,50%), transparent 97%, #000 100%);mask-image:radial-gradient(circle var(--r,0px) at var(--mx,50%) var(--my,50%), transparent 97%, #000 100%)">
+    <div data-intro="" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <span style="font-size:16px;font-weight:500;letter-spacing:-.01em">Kalpani Nimeshika</span>
+        <span style="font-size:14px;color:#A3A097">Senior UI/UX Engineer + Frontend Engineer</span>
+      </div>
+      <span style="display:flex;align-items:center;gap:10px;padding:9px 14px;border:1px solid rgba(237,235,228,.14);border-radius:999px;font-size:13px;color:#D6D3CA"><span style="width:7px;height:7px;border-radius:50%;background:#1F9D55;box-shadow:0 0 0 3px rgba(31,157,85,.25)"></span>Open to Senior UI/UX, Frontend &amp; Design Engineer roles</span>
+    </div>
+    <h1 style="margin:0;font-family:'Geist',sans-serif;font-weight:600;font-size:clamp(44px,7.4vw,128px);line-height:.94;letter-spacing:-.045em;color:#EDEBE4">
+      <span data-intro="" style="position:relative;display:block;width:fit-content">I design the screen.</span>
+      <span data-intro="" style="position:relative;display:block;width:fit-content">Then I <em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.02em;color:#FF6B2C">ship</em> it.</span>
+    </h1>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:32px">
+      <div data-intro="" style="display:flex;flex-direction:column;gap:28px;max-width:540px">
+        <p style="margin:0;font-size:18px;line-height:1.6;color:#A3A097;text-wrap:pretty">Five years turning UX into production-ready products across PropTech and FinTech — research, design systems, accessible UI, and the React / Angular code that ships it. <span style="color:#EDEBE4">One head, no handoff.</span></p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#work" style="display:flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;background:#EDEBE4;color:#0C0C0B;font-size:15px;font-weight:500;transition:background .2s" style-hover="background:#FF6B2C;color:#0C0C0B">See selected work<span aria-hidden="true">↓</span></a>
+          <a href="#contact" style="display:flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;border:1px solid rgba(237,235,228,.22);color:#EDEBE4;font-size:15px;font-weight:500;transition:border-color .2s,color .2s" style-hover="border-color:#FF6B2C;color:#FF6B2C">Get in touch</a>
+        </div>
+      </div>
+      <div data-intro="" style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;font:500 12px/1.4 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#A3A097">
+        <span style="display:flex;align-items:center;gap:8px;color:#7FB2FF"><span style="width:14px;height:14px;border-radius:50%;border:1px solid #7FB2FF"></span>Move your cursor — x-ray the build</span>
+        <span>Colombo, Sri Lanka · {{ time }} local</span>
+      </div>
+    </div>
+  </div>
+
+  <div ref="{{ ringRef }}" aria-hidden="true" style="position:absolute;left:0;top:0;z-index:3;border-radius:50%;border:1px solid rgba(127,178,255,.9);box-shadow:0 0 0 6px rgba(127,178,255,.07), 0 24px 80px rgba(0,0,0,.45);pointer-events:none;opacity:0">
+    <span style="position:absolute;left:50%;bottom:-32px;transform:translateX(-50%);white-space:nowrap;font:500 10px/1 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#7FB2FF;background:#0A1424;border:1px solid rgba(127,178,255,.4);padding:7px 10px;border-radius:999px">x-ray · design → code</span>
+  </div>
+</header>
+
+<div aria-hidden="true" style="border-top:1px solid rgba(237,235,228,.10);border-bottom:1px solid rgba(237,235,228,.10);overflow:hidden;padding:26px 0;background:#0C0C0B">
+  <div ref="{{ marqRef }}" style="display:flex;width:max-content;align-items:center">
+    <sc-for list="{{ marquee }}" as="m" hint-placeholder-count="10">
+      <span style="display:flex;align-items:center;gap:36px;padding-right:36px;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(28px,3.2vw,44px);color:#D6D3CA;white-space:nowrap">{{ m }}<span style="font-family:'Geist',sans-serif;font-style:normal;font-size:18px;color:#FF6B2C">✦</span></span>
+    </sc-for>
+  </div>
+</div>
+
+<section id="about" data-screen-label="About" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#0C0C0B">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(64px,8vw,112px)">
+    <div style="display:flex;flex-wrap:wrap;gap:32px 48px">
+      <div data-reveal="0" style="flex:0 0 200px;font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097;padding-top:14px">(01) About</div>
+      <div style="flex:1 1 560px;display:flex;flex-direction:column;gap:40px">
+        <h2 data-reveal="0" style="margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,4.6vw,68px);line-height:1.04;letter-spacing:-.01em;text-wrap:pretty">Most teams have designers who can't code and engineers who can't design. <span style="color:#7C796F">The handoff between them is where good products go to die.</span></h2>
+        <p data-reveal="80" style="margin:0;font-weight:600;font-size:clamp(34px,4.6vw,68px);line-height:1;letter-spacing:-.04em;color:#FF6B2C">I'm both.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 40px">
+          <p data-reveal="0" style="margin:0;font-size:17px;line-height:1.7;color:#BDBAB0;text-wrap:pretty">I take a product from problem framing through research, wireframes and design systems — then build the actual interface in React, Next.js or Angular. No Figma file over the wall. No “that's not how I designed it” in QA. <span style="color:#EDEBE4">The person who drew the screen is the person who shipped it.</span></p>
+          <p data-reveal="120" style="margin:0;font-size:17px;line-height:1.7;color:#BDBAB0;text-wrap:pretty">Five years across PropTech and FinTech — AI-powered tender tools, property-management platforms, financial dashboards — taught me that the best interfaces feel effortless precisely because someone obsessed over the part users never see.</p>
+        </div>
+      </div>
+    </div>
+
+    <div ref="{{ handoffRef }}" data-reveal="0" style="background:#141412;border:1px solid rgba(237,235,228,.10);border-radius:28px;padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;gap:36px">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">Where products break</span>
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.02em">Same five stages. One less gap.</span>
+        </div>
+        <div role="group" aria-label="Compare delivery models" style="display:flex;padding:4px;border:1px solid rgba(237,235,228,.14);border-radius:999px;gap:4px">
+          <button onClick="{{ setUsual }}" aria-pressed="{{ usualPressed }}" style="min-height:44px;padding:0 18px;border-radius:999px;border:none;cursor:pointer;font-size:14px;font-weight:500;background:{{ usualBg }};color:{{ usualFg }};transition:background .3s,color .3s">The usual way</button>
+          <button onClick="{{ setMine }}" aria-pressed="{{ minePressed }}" style="min-height:44px;padding:0 18px;border-radius:999px;border:none;cursor:pointer;font-size:14px;font-weight:500;background:{{ mineBg }};color:{{ mineFg }};transition:background .3s,color .3s">My way</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;font:500 11.5px/1.3 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#A3A097">
+          <span style="display:flex;flex-direction:column;gap:10px"><span style="width:9px;height:9px;border-radius:50%;border:1px solid #A3A097"></span>Problem framing</span>
+          <span style="display:flex;flex-direction:column;gap:10px"><span style="width:9px;height:9px;border-radius:50%;border:1px solid #A3A097"></span>Research</span>
+          <span style="display:flex;flex-direction:column;gap:10px"><span style="width:9px;height:9px;border-radius:50%;border:1px solid #A3A097"></span>Design system</span>
+          <span style="display:flex;flex-direction:column;gap:10px"><span style="width:9px;height:9px;border-radius:50%;border:1px solid #A3A097"></span>Build</span>
+          <span style="display:flex;flex-direction:column;gap:10px"><span style="width:9px;height:9px;border-radius:50%;border:1px solid #A3A097"></span>Ship</span>
+        </div>
+        <div style="position:relative;height:72px">
+          <div style="position:absolute;inset:0;opacity:{{ usualOp }};transition:opacity .6s">
+            <span style="position:absolute;left:0;width:54%;top:14px;height:10px;border-radius:999px;background:rgba(127,178,255,.6)"></span>
+            <span style="position:absolute;left:0;top:38px;font:500 12px/1 'Geist Mono',monospace;color:#7FB2FF">Designer</span>
+            <span style="position:absolute;left:55.5%;width:7%;top:18px;border-top:2px dashed #FF6B2C"></span>
+            <span style="position:absolute;left:59%;top:38px;transform:translateX(-50%);font:500 12px/1 'Geist Mono',monospace;color:#FF6B2C;white-space:nowrap">↯ handoff</span>
+            <span style="position:absolute;left:64%;right:0;top:14px;height:10px;border-radius:999px;background:rgba(237,235,228,.45)"></span>
+            <span style="position:absolute;right:0;top:38px;font:500 12px/1 'Geist Mono',monospace;color:#D6D3CA">Engineer</span>
+          </div>
+          <div style="position:absolute;inset:0;opacity:{{ mineOp }};transition:opacity .5s">
+            <span style="position:absolute;left:0;right:0;top:14px;height:10px;border-radius:999px;background:#FF6B2C;transform-origin:left;transform:scaleX({{ mineScale }});transition:transform 1.1s cubic-bezier(.7,0,.2,1)"></span>
+            <span style="position:absolute;left:0;top:38px;font:500 12px/1 'Geist Mono',monospace;color:#FF6B2C">Kalpani — one thread, end to end</span>
+          </div>
+        </div>
+        <p aria-live="polite" style="margin:0;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(22px,2.4vw,30px);line-height:1.25;color:#EDEBE4">{{ caption }}</p>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1px;background:rgba(237,235,228,.10);border:1px solid rgba(237,235,228,.10);border-radius:24px;overflow:hidden">
+      <div data-reveal="0" style="background:#0C0C0B;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;color:#FF6B2C;letter-spacing:.1em">→ 01</span>
+        <h3 style="margin:0;font-size:22px;font-weight:500;letter-spacing:-.02em">Design + build in one head</h3>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#A3A097">Discovery, research and accessible (WCAG) UI — then production code in Angular, React and TypeScript.</p>
+      </div>
+      <div data-reveal="100" style="background:#0C0C0B;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;color:#FF6B2C;letter-spacing:.1em">→ 02</span>
+        <h3 style="margin:0;font-size:22px;font-weight:500;letter-spacing:-.02em">Business goals → clean UX</h3>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#A3A097">I co-write user stories and shape concepts before a line of code exists, so the build starts from a validated direction.</p>
+      </div>
+      <div data-reveal="200" style="background:#0C0C0B;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;color:#FF6B2C;letter-spacing:.1em">→ 03</span>
+        <h3 style="margin:0;font-size:22px;font-weight:500;letter-spacing:-.02em">AI-assisted delivery</h3>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#A3A097">Claude, Cursor and Copilot handle the mechanical work. My time goes to the judgment calls.</p>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:40px 32px">
+      <div data-reveal="0" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid rgba(237,235,228,.16);padding-top:20px">
+        <span data-count="5" data-suffix="+" style="font-size:clamp(56px,6vw,88px);font-weight:600;letter-spacing:-.05em;line-height:.9">5+</span>
+        <span style="font-size:15px;color:#A3A097">years designing and shipping</span>
+      </div>
+      <div data-reveal="80" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid rgba(237,235,228,.16);padding-top:20px">
+        <span data-count="6" style="font-size:clamp(56px,6vw,88px);font-weight:600;letter-spacing:-.05em;line-height:.9">6</span>
+        <span style="font-size:15px;color:#A3A097">products owned in PropTech &amp; FinTech</span>
+      </div>
+      <div data-reveal="160" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid rgba(237,235,228,.16);padding-top:20px">
+        <span data-count="1500" data-suffix="+" style="font-size:clamp(56px,6vw,88px);font-weight:600;letter-spacing:-.05em;line-height:.9">1,500+</span>
+        <span style="font-size:15px;color:#A3A097">readers of my UI, UX &amp; frontend newsletter</span>
+      </div>
+      <div data-reveal="240" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid rgba(237,235,228,.16);padding-top:20px">
+        <span style="font-size:clamp(56px,6vw,88px);font-family:'Instrument Serif',serif;font-style:italic;letter-spacing:-.02em;line-height:.9;color:#FF6B2C">MSc</span>
+        <span style="font-size:15px;color:#A3A097">Advanced Software Engineering, Westminster</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" data-screen-label="Work" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#0C0C0B;border-top:1px solid rgba(237,235,228,.08)">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(02) Selected work</span>
+        <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">Six products.<br>Designed <em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#FF6B2C">and</em> shipped.</h2>
+      </div>
+      <div role="group" aria-label="Filter projects" data-reveal="120" style="display:flex;flex-wrap:wrap;gap:8px">
+        <sc-for list="{{ filters }}" as="f" hint-placeholder-count="5">
+          <button onClick="{{ f.pick }}" aria-pressed="{{ f.pressed }}" style="display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid {{ f.bd }};background:{{ f.bg }};color:{{ f.fg }};font-size:14px;font-weight:500;cursor:pointer;transition:background .25s,color .25s,border-color .25s">{{ f.label }}<span style="font:500 11px/1 'Geist Mono',monospace;opacity:.6">{{ f.count }}</span></button>
+        </sc-for>
+      </div>
+    </div>
+
+    <sc-if value="{{ showFeatured }}" hint-placeholder-val="{{ true }}">
+      <article data-reveal="0" style="display:flex;flex-wrap:wrap;background:#141412;border:1px solid rgba(237,235,228,.10);border-radius:28px;overflow:hidden">
+        <div style="flex:1.35 1 440px;position:relative;aspect-ratio:16/10;background:#1B1B18">
+          <image-slot id="proj-tender-assist" shape="rect" placeholder="Tender Assist — hero screenshot (16:10)"></image-slot>
+        </div>
+        <div style="flex:1 1 340px;padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:28px;box-sizing:border-box">
+          <div style="display:flex;flex-direction:column;gap:18px">
+            <div style="display:flex;justify-content:space-between;gap:12px;font:500 12px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase"><span style="color:#FF6B2C">01 · Flagship</span><span style="color:#A3A097">AI · GovTech</span></div>
+            <h3 style="margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,5vw,68px);line-height:.95;letter-spacing:-.01em">Tender Assist</h3>
+            <p style="margin:0;font-size:17px;line-height:1.6;color:#BDBAB0;text-wrap:pretty">AI-powered tender management and drafting tool for Australian government tenders.</p>
+            <p style="margin:0;font-size:15px;line-height:1.6;color:#A3A097"><span style="color:#EDEBE4">Owned end-to-end</span> — discovery, research, prototyping, design system and the shipped, accessible interface.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:20px">
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <sc-for list="{{ featStack }}" as="t" hint-placeholder-count="5">
+                <span style="padding:6px 10px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#D6D3CA">{{ t }}</span>
+              </sc-for>
+            </div>
+            <button onClick="{{ openFeatured }}" data-cursor="Open" style="align-self:flex-start;display:flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:none;background:#EDEBE4;color:#0C0C0B;font-size:15px;font-weight:500;cursor:pointer;transition:background .2s" style-hover="background:#FF6B2C">Project details<span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </article>
+    </sc-if>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px">
+      <sc-for list="{{ gridProjects }}" as="p" hint-placeholder-count="5">
+        <article data-card="" data-tilt="" style="position:relative;display:flex;flex-direction:column;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,-20%), rgba(255,107,44,.12), transparent 60%), #141412;border:1px solid rgba(237,235,228,.10);border-radius:22px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.1,1), border-color .3s;will-change:transform" style-hover="border-color:rgba(255,107,44,.45)">
+          <div style="position:relative;aspect-ratio:4/3;background:#1B1B18">
+            <image-slot id="{{ p.slot }}" shape="rect" placeholder="{{ p.placeholder }}"></image-slot>
+          </div>
+          <button onClick="{{ p.open }}" data-cursor="View" aria-label="{{ p.aria }}" style="display:flex;flex-direction:column;gap:12px;flex:1;text-align:left;padding:24px 24px 26px;background:none;border:none;color:#EDEBE4;cursor:pointer">
+            <span style="display:flex;justify-content:space-between;width:100%;font:500 11.5px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase"><span style="color:#FF6B2C">{{ p.n }}</span><span style="color:#A3A097">{{ p.kicker }}</span></span>
+            <span style="font-size:26px;font-weight:500;letter-spacing:-.025em;line-height:1.1">{{ p.name }}</span>
+            <span style="font-size:15px;line-height:1.55;color:#A3A097;text-wrap:pretty">{{ p.desc }}</span>
+            <span style="display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px">
+              <sc-for list="{{ p.stack }}" as="t" hint-placeholder-count="4">
+                <span style="padding:5px 9px;border-radius:999px;border:1px solid rgba(237,235,228,.14);font:500 11.5px/1 'Geist Mono',monospace;color:#D6D3CA">{{ t }}</span>
+              </sc-for>
+            </span>
+          </button>
+        </article>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="experience" data-screen-label="Experience" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#EDEBE4;color:#121211">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">(03) Experience</span>
+      <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">Five years,<br><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#B83A0B">one thread.</em></h2>
+    </div>
+
+    <ol ref="{{ tlRef }}" style="position:relative;list-style:none;margin:0;padding:0 0 0 44px">
+      <span aria-hidden="true" style="position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:rgba(18,18,17,.12)"></span>
+      <span ref="{{ tlFillRef }}" aria-hidden="true" style="position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:#B83A0B;transform-origin:top;transform:scaleY(0)"></span>
+
+      <li data-reveal="0" style="position:relative;padding-bottom:64px">
+        <span data-dot="" aria-hidden="true" style="position:absolute;left:-44px;top:4px;width:16px;height:16px;border-radius:50%;box-sizing:border-box;border:2px solid #8A867C;background:#EDEBE4;transition:background .3s,border-color .3s"></span>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 40px">
+          <div style="flex:0 0 220px;display:flex;flex-direction:column;gap:8px">
+            <span style="font:500 13px/1.3 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase">Aug 2024 — Present</span>
+            <span style="font-size:14px;color:#57544C">Australia · Remote</span>
+            <span style="align-self:flex-start;padding:5px 10px;border-radius:999px;background:#121211;color:#EDEBE4;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase">Current</span>
+          </div>
+          <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <h3 style="margin:0;font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.03em">Senior UI/UX Engineer</h3>
+              <span style="font-size:16px;color:#57544C">JRC Software / Proptech Labs</span>
+            </div>
+            <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;max-width:68ch">
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Owned end-to-end design and frontend delivery</strong> for AI-powered PropTech and tender-management products — from problem framing through research, design system and shipped interface, with no separate handoff step.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Built and governed a reusable component library and design tokens</strong> that standardised UI across multiple product teams, cutting visual inconsistency and rebuild work.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Mentored junior engineers and designers</strong> through code reviews and design critiques, raising the baseline quality of what the team shipped.</span></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li data-reveal="0" style="position:relative;padding-bottom:64px">
+        <span data-dot="" aria-hidden="true" style="position:absolute;left:-44px;top:4px;width:16px;height:16px;border-radius:50%;box-sizing:border-box;border:2px solid #8A867C;background:#EDEBE4;transition:background .3s,border-color .3s"></span>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 40px">
+          <div style="flex:0 0 220px;display:flex;flex-direction:column;gap:8px">
+            <span style="font:500 13px/1.3 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase">Jun 2025 — Jul 2026</span>
+          </div>
+          <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:6px">
+            <h3 style="margin:0;font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.03em">Senior Frontend Developer</h3>
+            <span style="font-size:16px;color:#57544C">MRI Software · Product development</span>
+          </div>
+        </div>
+      </li>
+
+      <li data-reveal="0" style="position:relative;padding-bottom:64px">
+        <span data-dot="" aria-hidden="true" style="position:absolute;left:-44px;top:4px;width:16px;height:16px;border-radius:50%;box-sizing:border-box;border:2px solid #8A867C;background:#EDEBE4;transition:background .3s,border-color .3s"></span>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 40px">
+          <div style="flex:0 0 220px;display:flex;flex-direction:column;gap:8px">
+            <span style="font:500 13px/1.3 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase">Jul 2023 — Aug 2024</span>
+            <span style="font-size:14px;color:#57544C">Australia · Remote</span>
+          </div>
+          <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <h3 style="margin:0;font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.03em">UI/UX Engineer</h3>
+              <span style="font-size:16px;color:#57544C">JRC Software / Proptech Labs</span>
+            </div>
+            <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;max-width:68ch">
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Designed and built data-visualisation interfaces</strong> for complex datasets in Angular and TypeScript, keeping them responsive and legible under heavy data load.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Turned ambiguous business requirements into intuitive, tested interfaces</strong> by mapping user flows before development and converting them into reusable components.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span>Held the codebase to a high frontend standard through <strong style="font-weight:600;color:#121211">structured code reviews</strong>, managing delivery through Azure DevOps and JIRA.</span></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li data-reveal="0" style="position:relative;padding-bottom:64px">
+        <span data-dot="" aria-hidden="true" style="position:absolute;left:-44px;top:4px;width:16px;height:16px;border-radius:50%;box-sizing:border-box;border:2px solid #8A867C;background:#EDEBE4;transition:background .3s,border-color .3s"></span>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 40px">
+          <div style="flex:0 0 220px;display:flex;flex-direction:column;gap:8px">
+            <span style="font:500 13px/1.3 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase">Dec 2022 — Jun 2023</span>
+            <span style="font-size:14px;color:#57544C">Colombo</span>
+          </div>
+          <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <h3 style="margin:0;font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.03em">UI/UX Engineer</h3>
+              <span style="font-size:16px;color:#57544C">FINAP — Fintechnology Asia Pacific · Client: Softlogic Life</span>
+            </div>
+            <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;max-width:68ch">
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Built modular, cross-platform responsive interfaces</strong> for a major life insurer's account and investment-management web app in Angular, JavaScript and SCSS.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Converted product concepts into interactive prototypes</strong> during early discovery, shortening the path from idea to validated direction.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span>Closed the gap between design intent and final build by <strong style="font-weight:600;color:#121211">staying involved from wireframe to production release</strong>.</span></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li data-reveal="0" style="position:relative;padding-bottom:8px">
+        <span data-dot="" aria-hidden="true" style="position:absolute;left:-44px;top:4px;width:16px;height:16px;border-radius:50%;box-sizing:border-box;border:2px solid #8A867C;background:#EDEBE4;transition:background .3s,border-color .3s"></span>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 40px">
+          <div style="flex:0 0 220px;display:flex;flex-direction:column;gap:8px">
+            <span style="font:500 13px/1.3 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase">Aug 2019 — May 2022</span>
+            <span style="font-size:14px;color:#57544C">International clients</span>
+          </div>
+          <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <h3 style="margin:0;font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.03em">Software Engineer</h3>
+              <span style="font-size:16px;color:#57544C">Innopixel (Pvt) Ltd &amp; freelance · Client: 株式会社Nプラン (N Plan Co. Ltd)</span>
+            </div>
+            <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;max-width:68ch">
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span><strong style="font-weight:600;color:#121211">Built and maintained single-page apps and responsive UIs</strong> in React, modern JavaScript/TypeScript and SCSS for international clients.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span>Expanded feature sets and refactored existing code alongside backend developers to <strong style="font-weight:600;color:#121211">ship integrated, better-performing pages</strong>.</span></li>
+              <li style="display:flex;gap:14px;font-size:16px;line-height:1.65;color:#2A2925"><span aria-hidden="true" style="flex:none;margin-top:12px;width:12px;height:1px;background:#B83A0B"></span><span>Delivered in an Agile/Scrum workflow through peer programming and iterative review.</span></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+    </ol>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px 32px;padding-top:24px">
+      <div data-reveal="0" style="display:flex;flex-direction:column;gap:18px;border-top:2px solid #121211;padding-top:22px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">Education</span>
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:18px;font-weight:600;letter-spacing:-.01em">MSc Advanced Software Engineering</span><span style="font-size:15px;color:#57544C">University of Westminster · 2024 — 2026</span></div>
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:18px;font-weight:600;letter-spacing:-.01em">BSc Physical Science (ICT)</span><span style="font-size:15px;color:#57544C">University of Sri Jayewardenepura · Dept. of Computer Science</span></div>
+      </div>
+      <div data-reveal="100" style="display:flex;flex-direction:column;gap:18px;border-top:2px solid #121211;padding-top:22px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">Community</span>
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:18px;font-weight:600;letter-spacing:-.01em">Author, UI · UX · frontend newsletter</span><span style="font-size:15px;color:#57544C">1,500+ readers</span></div>
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:18px;font-weight:600;letter-spacing:-.01em">Main Organizer, ELIXIR Hackathon</span><span style="font-size:15px;color:#57544C">2019 · Computer Science Society member, 2017 — 2019</span></div>
+      </div>
+      <div data-reveal="200" style="display:flex;flex-direction:column;gap:18px;border-top:2px solid #121211;padding-top:22px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">Certifications</span>
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.4">
+          <li>Design Psychology: Master the Art and Science of UX Design</li>
+          <li>Use AI Responsibly</li>
+          <li>Stay Ahead of the AI Curve</li>
+          <li>Maximize Productivity With AI Tools</li>
+          <li>Abstract Reasoning</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" data-screen-label="Skills" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#0C0C0B">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(04) Skills</span>
+        <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">Both sides<br><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#FF6B2C">of the handoff.</em></h2>
+      </div>
+      <span data-reveal="120" style="display:flex;align-items:center;gap:8px;font:500 12px/1 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#A3A097"><span style="width:7px;height:7px;border-radius:50%;background:#FF6B2C"></span>Top skills on LinkedIn</span>
+    </div>
+
+    <div aria-live="polite" data-reveal="0" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 20px;padding:22px 26px;min-height:76px;box-sizing:border-box;background:#141412;border:1px solid rgba(237,235,228,.10);border-radius:20px">
+      <span style="font:500 12px/1.3 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#FF6B2C">{{ skillKicker }}</span>
+      <span style="flex:1 1 320px;font-size:17px;line-height:1.5;color:#D6D3CA">{{ skillText }}</span>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:40px 32px">
+      <sc-for list="{{ skillCats }}" as="c" hint-placeholder-count="4">
+        <div data-reveal="0" style="display:flex;flex-direction:column;gap:18px;border-top:1px solid rgba(237,235,228,.18);padding-top:22px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+            <h3 style="margin:0;font-size:22px;font-weight:500;letter-spacing:-.02em">{{ c.title }}</h3>
+            <span style="font:500 12px/1 'Geist Mono',monospace;color:#A3A097">{{ c.count }}</span>
+          </div>
+          <span style="font-size:14px;color:#A3A097;margin-top:-8px">{{ c.blurb }}</span>
+          <div style="display:flex;flex-wrap:wrap;gap:8px">
+            <sc-for list="{{ c.items }}" as="s" hint-placeholder-count="8">
+              <button onMouseEnter="{{ s.pick }}" onFocus="{{ s.pick }}" onClick="{{ s.pick }}" aria-label="{{ s.aria }}" style="display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid {{ s.bd }};background:{{ s.bg }};color:{{ s.fg }};font-size:14px;cursor:pointer;transition:background .2s,color .2s,border-color .2s">{{ s.name }}<sc-if value="{{ s.top }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width:6px;height:6px;border-radius:50%;background:#FF6B2C"></span></sc-if></button>
+            </sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-screen-label="Contact" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px) 40px;background:#FF6B2C;color:#0C0C0B">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(56px,8vw,96px)">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase">(05) Contact</span>
+      <p data-reveal="60" style="margin:0;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(30px,4vw,56px);line-height:1.05">Need a designer and an engineer?</p>
+      <h2 data-reveal="120" style="margin:0;font-weight:600;font-size:clamp(84px,17vw,270px);line-height:.82;letter-spacing:-.06em">Hire one.</h2>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between">
+      <div style="flex:1 1 520px;display:flex;flex-direction:column">
+        <div data-reveal="0" style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-bottom:28px">
+          <button onClick="{{ copyEmail }}" data-cursor="Copy" style="display:flex;align-items:center;gap:14px;padding:0;background:none;border:none;border-bottom:2px solid #0C0C0B;color:#0C0C0B;font-size:clamp(20px,2.6vw,34px);font-weight:500;letter-spacing:-.02em;cursor:pointer;text-align:left;word-break:break-all">kalpaninimeshika820@gmail.com</button>
+          <span aria-live="polite" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:#0C0C0B;color:#FF6B2C">{{ copyLabel }}</span>
+        </div>
+        <a href="https://www.linkedin.com/in/kalpani-nimeshika" target="_blank" rel="noopener" data-reveal="0" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 8px;border-top:1px solid rgba(12,12,11,.3);color:#0C0C0B;transition:background .2s" style-hover="background:rgba(12,12,11,.07);color:#0C0C0B"><span style="font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.02em">LinkedIn</span><span style="display:flex;gap:16px;align-items:center;font:500 13px/1 'Geist Mono',monospace">in/kalpani-nimeshika<span aria-hidden="true" style="font-size:18px">↗</span></span></a>
+        <a href="https://github.com/Kalpani820" target="_blank" rel="noopener" data-reveal="60" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 8px;border-top:1px solid rgba(12,12,11,.3);color:#0C0C0B;transition:background .2s" style-hover="background:rgba(12,12,11,.07);color:#0C0C0B"><span style="font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.02em">GitHub</span><span style="display:flex;gap:16px;align-items:center;font:500 13px/1 'Geist Mono',monospace">@Kalpani820<span aria-hidden="true" style="font-size:18px">↗</span></span></a>
+        <a href="mailto:kalpaninimeshika820@gmail.com" data-reveal="120" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 8px;border-top:1px solid rgba(12,12,11,.3);color:#0C0C0B;transition:background .2s" style-hover="background:rgba(12,12,11,.07);color:#0C0C0B"><span style="font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.02em">Email</span><span style="display:flex;gap:16px;align-items:center;font:500 13px/1 'Geist Mono',monospace">Write to me<span aria-hidden="true" style="font-size:18px">↗</span></span></a>
+        <a href="tel:+94779515458" data-reveal="180" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 8px;border-top:1px solid rgba(12,12,11,.3);border-bottom:1px solid rgba(12,12,11,.3);color:#0C0C0B;transition:background .2s" style-hover="background:rgba(12,12,11,.07);color:#0C0C0B"><span style="font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.02em">Phone</span><span style="display:flex;gap:16px;align-items:center;font:500 13px/1 'Geist Mono',monospace">+94 77 951 5458<span aria-hidden="true" style="font-size:18px">↗</span></span></a>
+      </div>
+      <div data-reveal="100" style="flex:0 1 340px;display:flex;flex-direction:column;gap:28px">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase">Open to</span>
+          <span style="font-size:20px;line-height:1.4;font-weight:500;letter-spacing:-.01em">Senior UI/UX Engineer, Frontend or Design Engineer roles — local, remote or relocation.</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase">Local time</span>
+          <span style="font-size:20px;font-weight:500">Colombo, Sri Lanka — {{ time }}</span>
+        </div>
+      </div>
+    </div>
+
+    <footer style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:28px;border-top:1px solid rgba(12,12,11,.3);font:500 12px/1.4 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase">
+      <span>© 2026 Kalpani Nimeshika</span>
+      <span>Designed &amp; built by the same person</span>
+      <a href="#top" style="color:#0C0C0B;display:flex;gap:8px;align-items:center;padding:10px 0" style-hover="color:#0C0C0B;opacity:.6">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+</section>
+
+<sc-if value="{{ hasOpen }}" hint-placeholder-val="{{ false }}">
+  <div onClick="{{ close }}" role="dialog" aria-modal="true" aria-label="{{ m.name }}" style="position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,8,7,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)">
+    <div ref="{{ panelRef }}" onClick="{{ stop }}" style="width:100%;max-width:780px;max-height:calc(100vh - 40px);overflow:auto;box-sizing:border-box;background:#141412;border:1px solid rgba(237,235,228,.14);border-radius:28px;padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:28px;box-shadow:0 40px 120px rgba(0,0,0,.6)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <span style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#A3A097">{{ m.n }} / 06 · {{ m.kicker }}</span>
+        <button onClick="{{ close }}" aria-label="Close project details" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(237,235,228,.18);background:none;color:#EDEBE4;font-size:18px;cursor:pointer;transition:border-color .2s,color .2s" style-hover="border-color:#FF6B2C;color:#FF6B2C">✕</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <h3 style="margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6vw,76px);line-height:.95;letter-spacing:-.01em">{{ m.name }}</h3>
+        <p style="margin:0;font-size:18px;line-height:1.6;color:#BDBAB0;text-wrap:pretty">{{ m.desc }}</p>
+      </div>
+      <dl style="margin:0;display:flex;flex-direction:column">
+        <div style="display:flex;flex-wrap:wrap;gap:8px 24px;padding:18px 0;border-top:1px solid rgba(237,235,228,.10)">
+          <dt style="flex:0 0 120px;font:500 12px/1.6 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#A3A097">My role</dt>
+          <dd style="margin:0;flex:1 1 300px;font-size:16px;line-height:1.6">{{ m.role }}</dd>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px 24px;padding:18px 0;border-top:1px solid rgba(237,235,228,.10)">
+          <dt style="flex:0 0 120px;font:500 12px/1.6 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#A3A097">Stack</dt>
+          <dd style="margin:0;flex:1 1 300px;display:flex;flex-wrap:wrap;gap:6px">
+            <sc-for list="{{ m.stack }}" as="t" hint-placeholder-count="4">
+              <span style="padding:6px 10px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#D6D3CA">{{ t }}</span>
+            </sc-for>
+          </dd>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px 24px;padding:18px 0;border-top:1px solid rgba(237,235,228,.10);border-bottom:1px solid rgba(237,235,228,.10)">
+          <dt style="flex:0 0 120px;font:500 12px/1.6 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#A3A097">Context</dt>
+          <dd style="margin:0;flex:1 1 300px;font-size:16px;line-height:1.6">{{ m.org }}</dd>
+        </div>
+      </dl>
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <button onClick="{{ prev }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(237,235,228,.18);background:none;color:#EDEBE4;font-size:14px;cursor:pointer;transition:border-color .2s" style-hover="border-color:#FF6B2C">← {{ prevName }}</button>
+        <button onClick="{{ next }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:999px;border:none;background:#EDEBE4;color:#0C0C0B;font-size:14px;font-weight:500;cursor:pointer;transition:background .2s" style-hover="background:#FF6B2C">{{ nextName }} →</button>
+      </div>
+    </div>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lens&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Interaction&quot;},&quot;cursor&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Interaction&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Full&quot;,&quot;Reduced&quot;],&quot;default&quot;:&quot;Full&quot;,&quot;tsType&quot;:&quot;'Full' | 'Reduced'&quot;,&quot;section&quot;:&quot;Interaction&quot;}}">
+const PROJECTS = [
+  { id: 'tender', n: '01', name: 'Tender Assist', kicker: 'AI · GovTech', cats: ['AI'], desc: 'AI-powered tender management and drafting tool for Australian government tenders.', stack: ['Angular', 'React', 'TypeScript', 'SCSS', 'Figma'], role: 'Owned end-to-end — discovery, research, prototyping, design system and the shipped, accessible (WCAG) interface.', org: 'JRC Software / Proptech Labs · 2024 — Present' },
+  { id: 'invoice', n: '02', name: 'Invoice Automate', kicker: 'AI · Finance ops', cats: ['AI', 'FinTech'], desc: 'AI-powered invoicing automation with built-in workflows and rules, delivering time and cost savings.', stack: ['Angular', 'JavaScript', 'SCSS', '.NET'], role: 'UI/UX design and frontend engineering, working alongside a .NET backend.', org: 'JRC Software / Proptech Labs' },
+  { id: 'bricks', n: '03', name: 'Bricks+Agent', kicker: 'PropTech', cats: ['PropTech'], desc: 'Property management system streamlining maintenance for property managers, trades, tenants and owners.', stack: ['Angular', 'JavaScript', 'SCSS', '.NET'], role: 'UI/UX design and frontend engineering across a multi-role product — managers, trades, tenants and owners.', org: 'JRC Software / Proptech Labs' },
+  { id: 'inspect', n: '04', name: 'Inspection Manager', kicker: 'PropTech', cats: ['PropTech'], desc: 'Real-estate solution for efficient, structured property inspections.', stack: ['JavaScript', 'jQuery', 'CSS', 'HTML', '.NET'], role: 'Interface design and frontend build for structured, field-ready inspection flows.', org: 'JRC Software / Proptech Labs' },
+  { id: 'lifeup', n: '05', name: 'LIFEUP Unitlink', kicker: 'FinTech · Insurance', cats: ['FinTech'], desc: 'Responsive web app for personal account management, investments, loyalty points and client portfolios.', stack: ['Angular', 'JavaScript', 'CSS', 'HTML', 'Figma'], role: 'Modular, cross-platform responsive UI and interactive prototypes in early discovery — involved from wireframe to production release.', org: 'FINAP · Client: Softlogic Life · 2022 — 2023' },
+  { id: 'nboard', n: '06', name: 'Nboard', kicker: 'Collaboration', cats: ['Collaboration'], desc: 'Visual whiteboard project-management tool for brainstorming, feedback and strategy mapping.', stack: ['React', 'Node.js', 'SCSS', 'MySQL'], role: 'Frontend engineering of a real-time, canvas-style collaboration interface.', org: 'Product build' }
+];
+const SKILLS = [
+  { title: 'Design & UX', blurb: 'Research to pixel-level systems', items: ['Figma', 'Design Systems', 'Accessibility (WCAG)', 'User Research', 'Usability Testing', 'Wireframing', 'Prototyping', 'Responsive Design', 'Adobe XD', 'Sketch', 'Photoshop', 'Illustrator'] },
+  { title: 'Frontend', blurb: 'Production code, typed and accessible', items: ['React', 'Angular', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'SCSS/Sass', 'Vue.js', 'jQuery', 'Node.js'] },
+  { title: 'Practices', blurb: 'How the work actually gets done', items: ['Discovery & Problem Framing', 'User Story Writing', 'AI-Assisted Workflows', 'Code Reviews', 'Mentoring', 'Agile / Scrum', 'Cross-Functional Collaboration'] },
+  { title: 'Tools & Platforms', blurb: 'Where the work lives', items: ['Git', 'Azure DevOps', 'JIRA', 'VS Code', 'Claude', 'Cursor', 'Copilot', 'MySQL', 'MongoDB', 'Firebase'] }
+];
+const TOP = { 'React': 1, 'Angular': 1, 'User Research': 1 };
+const ALIAS = { 'JavaScript (ES6+)': 'JavaScript', 'HTML5': 'HTML', 'CSS3': 'CSS', 'SCSS/Sass': 'SCSS' };
+const NOTES = {
+  'Design Systems': 'Built and governed a reusable component library and design tokens used across multiple product teams.',
+  'Accessibility (WCAG)': 'Accessible (WCAG) interfaces shipped to production — Tender Assist end to end.',
+  'User Research': 'Research-led discovery from problem framing to shipped UI.',
+  'Usability Testing': 'Ambiguous requirements turned into intuitive, tested interfaces.',
+  'Wireframing': 'User flows mapped before development, then converted into reusable components.',
+  'Prototyping': 'Interactive prototypes in early discovery — shortening idea → validated direction.',
+  'Responsive Design': 'Cross-platform responsive interfaces for a major life insurer’s investment app.',
+  'Discovery & Problem Framing': 'Every feature starts here — before research, before design, before code.',
+  'User Story Writing': 'Co-writes user stories and shapes concepts before a line of code exists.',
+  'AI-Assisted Workflows': 'Claude, Cursor and Copilot for the mechanical work — time saved goes to judgment calls.',
+  'Code Reviews': 'Structured code reviews and design critiques that raised the team’s baseline.',
+  'Mentoring': 'Mentors junior engineers and designers through reviews and critiques.',
+  'Agile / Scrum': 'Agile/Scrum delivery with peer programming and iterative review.',
+  'Cross-Functional Collaboration': 'Works across product, business stakeholders and backend teams.',
+  'Azure DevOps': 'Delivery managed through Azure DevOps and JIRA.',
+  'JIRA': 'Delivery managed through Azure DevOps and JIRA.',
+  'Claude': 'Part of an AI-assisted delivery workflow.', 'Cursor': 'Part of an AI-assisted delivery workflow.', 'Copilot': 'Part of an AI-assisted delivery workflow.',
+  'TypeScript': 'Data-visualisation interfaces for complex datasets, kept legible under heavy load.'
+};
+
+class Component extends DCLogic {
+  state = { filter: 'All', open: null, mode: 'usual', touched: false, skill: null, copied: false, narrow: false, active: '', time: '' };
+  heroRef = React.createRef(); ringRef = React.createRef(); barRef = React.createRef(); tlRef = React.createRef();
+  tlFillRef = React.createRef(); marqRef = React.createRef(); handoffRef = React.createRef(); panelRef = React.createRef();
+
+  reduced() { return this.props.motion === 'Reduced' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+
+  componentDidMount() {
+    this._c = [];
+    const on = (t, e, f, o) => { t.addEventListener(e, f, o); this._c.push(() => t.removeEventListener(e, f, o)); };
+    const tick = () => { try { const t = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }).format(new Date()); if (t !== this.state.time) this.setState({ time: t }); } catch (e) {} };
+    tick(); const iv = setInterval(tick, 15000); this._c.push(() => clearInterval(iv));
+    const rs = () => { const n = innerWidth < 820; if (n !== this.state.narrow) this.setState({ narrow: n }); };
+    rs(); on(window, 'resize', rs);
+    on(window, 'keydown', e => {
+      if (!this.state.open) return;
+      if (e.key === 'Escape') this.setState({ open: null });
+      if (e.key === 'ArrowRight') this.step(1);
+      if (e.key === 'ArrowLeft') this.step(-1);
+    });
+    this.initLens(on); this.initCursor(on); this.initTilt(on); this.initScroll(on); this.initReveal(); this.initMarquee(on); this.initIntro(); this.initHandoff();
+  }
+
+  componentWillUnmount() {
+    (this._c || []).forEach(f => f());
+    cancelAnimationFrame(this._raf); cancelAnimationFrame(this._raf2);
+    this._io && this._io.disconnect(); this._io2 && this._io2.disconnect();
+    this._cur && this._cur.remove();
+    document.body.style.overflow = '';
+  }
+
+  componentDidUpdate(pp, ps) {
+    if (this.state.open !== ps.open) {
+      document.body.style.overflow = this.state.open ? 'hidden' : '';
+      const p = this.panelRef.current;
+      if (p && this.state.open && !this.reduced()) p.animate([{ opacity: 0, transform: 'translateY(24px) scale(.98)' }, { opacity: 1, transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.2,.7,.1,1)' });
+    }
+    if (this.state.filter !== ps.filter && !this.reduced()) {
+      document.querySelectorAll('[data-card]').forEach((el, i) => el.animate([{ opacity: 0, transform: 'translateY(20px)' }, { opacity: 1, transform: 'none' }], { duration: 560, delay: i * 60, easing: 'cubic-bezier(.2,.7,.1,1)', fill: 'backwards' }));
+    }
+  }
+
+  initLens(on) {
+    const h = this.heroRef.current, ring = this.ringRef.current; if (!h || !ring) return;
+    let tx = 0, ty = 0, cx = 0, cy = 0, r = 0, inside = false, init = false;
+    on(h, 'pointermove', e => { if (e.pointerType !== 'mouse') return; const b = h.getBoundingClientRect(); tx = e.clientX - b.left; ty = e.clientY - b.top; inside = true; });
+    on(h, 'pointerleave', () => { inside = false; });
+    const loop = t => {
+      this._raf = requestAnimationFrame(loop);
+      const w = h.clientWidth, hh = h.clientHeight;
+      if (h.getBoundingClientRect().bottom < 0) return;
+      const enabled = this.props.lens !== false, red = this.reduced();
+      let tr;
+      if (!enabled) tr = 0;
+      else if (inside) tr = Math.min(190, w * 0.2);
+      else {
+        tr = Math.max(70, Math.min(128, w * 0.2));
+        if (red) { tx = w * 0.7; ty = hh * 0.48; }
+        else { tx = w * (0.56 + 0.22 * Math.sin(t / 2900)); ty = hh * (0.47 + 0.12 * Math.sin(t / 1900)); }
+      }
+      if (!init) { cx = tx; cy = ty; init = true; }
+      const k = inside ? 0.22 : 0.06;
+      cx += (tx - cx) * k; cy += (ty - cy) * k; r += (tr - r) * 0.1;
+      h.style.setProperty('--mx', cx.toFixed(1) + 'px');
+      h.style.setProperty('--my', cy.toFixed(1) + 'px');
+      h.style.setProperty('--r', Math.max(0, r).toFixed(1) + 'px');
+      ring.style.width = ring.style.height = (2 * r).toFixed(1) + 'px';
+      ring.style.transform = `translate(${(cx - r).toFixed(1)}px, ${(cy - r).toFixed(1)}px)`;
+      ring.style.opacity = r > 6 ? '1' : '0';
+    };
+    this._raf = requestAnimationFrame(loop);
+  }
+
+  initCursor(on) {
+    if (!window.matchMedia || !matchMedia('(pointer: fine)').matches) return;
+    const c = document.createElement('div');
+    c.setAttribute('aria-hidden', 'true');
+    c.style.cssText = "position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px 0 0 -14px;border:1.5px solid #FF6B2C;border-radius:999px;pointer-events:none;z-index:9999;display:flex;align-items:center;justify-content:center;font:500 10px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#0C0C0B;box-sizing:border-box;transition:width .3s cubic-bezier(.2,.7,.1,1),height .3s cubic-bezier(.2,.7,.1,1),margin .3s cubic-bezier(.2,.7,.1,1),background .25s,border-color .25s,opacity .2s;opacity:0";
+    document.body.appendChild(c); this._cur = c;
+    let x = -100, y = -100, cx = -100, cy = -100, size = 28;
+    const setSize = s => { if (s === size) return; size = s; c.style.width = c.style.height = s + 'px'; c.style.margin = (-s / 2) + 'px 0 0 ' + (-s / 2) + 'px'; };
+    on(window, 'pointermove', e => {
+      x = e.clientX; y = e.clientY;
+      if (this.props.cursor === false || e.pointerType !== 'mouse') { c.style.opacity = '0'; return; }
+      c.style.opacity = '1';
+      const tg = e.target && e.target.closest ? e.target : null;
+      const lab = tg && tg.closest('[data-cursor]');
+      const inter = tg && tg.closest('a,button');
+      const onOrange = tg && tg.closest('#contact');
+      const ink = onOrange ? '#0C0C0B' : '#FF6B2C';
+      if (lab) { setSize(76); c.style.background = ink; c.style.borderColor = ink; c.style.color = onOrange ? '#FF6B2C' : '#0C0C0B'; c.textContent = lab.getAttribute('data-cursor'); }
+      else if (inter) { setSize(48); c.style.background = 'transparent'; c.style.borderColor = ink; c.textContent = ''; }
+      else { setSize(28); c.style.background = 'transparent'; c.style.borderColor = ink; c.textContent = ''; }
+    });
+    on(document, 'pointerleave', () => { c.style.opacity = '0'; });
+    const loop = () => { this._raf2 = requestAnimationFrame(loop); cx += (x - cx) * 0.2; cy += (y - cy) * 0.2; c.style.transform = `translate(${cx.toFixed(1)}px, ${cy.toFixed(1)}px)`; };
+    this._raf2 = requestAnimationFrame(loop);
+  }
+
+  initTilt(on) {
+    on(document, 'pointermove', e => {
+      const el = e.target && e.target.closest ? e.target.closest('[data-tilt]') : null;
+      if (this._tilt && this._tilt !== el) this._tilt.style.transform = '';
+      this._tilt = el;
+      if (!el || e.pointerType !== 'mouse') return;
+      const b = el.getBoundingClientRect(), px = (e.clientX - b.left) / b.width, py = (e.clientY - b.top) / b.height;
+      el.style.setProperty('--gx', (px * 100).toFixed(1) + '%'); el.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+      if (this.reduced()) return;
+      el.style.transform = `perspective(1000px) rotateX(${((0.5 - py) * 5).toFixed(2)}deg) rotateY(${((px - 0.5) * 6).toFixed(2)}deg) translateY(-4px)`;
+    });
+  }
+
+  initScroll(on) {
+    const ids = ['about', 'work', 'experience', 'skills', 'contact'];
+    const f = () => {
+      const d = document.documentElement, p = scrollY / Math.max(1, d.scrollHeight - innerHeight);
+      if (this.barRef.current) this.barRef.current.style.transform = `scaleX(${Math.min(1, p).toFixed(4)})`;
+      const tl = this.tlRef.current, fill = this.tlFillRef.current;
+      if (tl && fill) {
+        const b = tl.getBoundingClientRect(), mark = innerHeight * 0.6;
+        fill.style.transform = `scaleY(${Math.min(1, Math.max(0, (mark - b.top) / b.height)).toFixed(4)})`;
+        tl.querySelectorAll('[data-dot]').forEach(dot => { const lit = dot.getBoundingClientRect().top < mark; dot.style.background = lit ? '#B83A0B' : '#EDEBE4'; dot.style.borderColor = lit ? '#B83A0B' : '#8A867C'; });
+      }
+      let act = '';
+      ids.forEach(id => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top < innerHeight * 0.4) act = id; });
+      if (act !== this.state.active) this.setState({ active: act });
+    };
+    on(window, 'scroll', f, { passive: true }); on(window, 'resize', f); f();
+  }
+
+  countUp(el) {
+    const end = +el.getAttribute('data-count'), suf = el.getAttribute('data-suffix') || '', final = el.textContent, t0 = performance.now(), dur = 1400;
+    const fmt = v => v.toLocaleString('en-US');
+    const step = t => { const q = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - q, 4); el.textContent = fmt(Math.round(end * e)) + suf; if (q < 1) requestAnimationFrame(step); else el.textContent = final; };
+    requestAnimationFrame(step);
+  }
+
+  initReveal() {
+    if (this.reduced() || !('IntersectionObserver' in window)) return;
+    this._io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target; this._io.unobserve(el);
+      const d = +el.getAttribute('data-reveal') || 0;
+      el.style.opacity = '';
+      el.animate([{ opacity: 0, transform: 'translateY(32px)', filter: 'blur(8px)' }, { opacity: 1, transform: 'none', filter: 'blur(0px)' }], { duration: 950, delay: d, easing: 'cubic-bezier(.2,.7,.1,1)', fill: 'backwards' });
+      el.querySelectorAll('[data-count]').forEach(n => setTimeout(() => this.countUp(n), d + 150));
+    }), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('[data-reveal]').forEach(el => {
+      if (el.getBoundingClientRect().top < innerHeight * 0.92) return;
+      el.style.opacity = '0'; this._io.observe(el);
+    });
+  }
+
+  initIntro() {
+    if (this.reduced()) return;
+    document.querySelectorAll('[data-intro]').forEach((el, i) => el.animate([{ opacity: 0, transform: 'translateY(36px)', filter: 'blur(10px)' }, { opacity: 1, transform: 'none', filter: 'blur(0px)' }], { duration: 1100, delay: 120 + i * 110, easing: 'cubic-bezier(.2,.7,.1,1)', fill: 'backwards' }));
+  }
+
+  initMarquee(on) {
+    const m = this.marqRef.current; if (!m || this.reduced()) return;
+    const a = m.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 48000, iterations: Infinity });
+    on(m, 'pointerenter', () => { a.playbackRate = 0.25; });
+    on(m, 'pointerleave', () => { a.playbackRate = 1; });
+  }
+
+  initHandoff() {
+    const el = this.handoffRef.current; if (!el || !('IntersectionObserver' in window)) return;
+    this._io2 = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      this._io2.disconnect();
+      setTimeout(() => { if (!this.state.touched) this.setState({ mode: 'mine' }); }, 1800);
+    }), { threshold: 0.6 });
+    this._io2.observe(el);
+  }
+
+  step(d) {
+    const i = PROJECTS.findIndex(p => p.id === this.state.open);
+    this.setState({ open: PROJECTS[(i + d + PROJECTS.length) % PROJECTS.length].id });
+  }
+
+  copyEmail = () => {
+    const email = 'kalpaninimeshika820@gmail.com';
+    const done = () => { this.setState({ copied: true }); clearTimeout(this._ct); this._ct = setTimeout(() => this.setState({ copied: false }), 2200); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(email).then(done, done);
+    else done();
+  };
+
+  renderVals() {
+    const s = this.state;
+    const navItems = [['about', 'About'], ['work', 'Work'], ['experience', 'Experience'], ['skills', 'Skills'], ['contact', 'Contact']].map(([id, label]) => ({
+      href: '#' + id, label, fg: s.active === id ? '#0C0C0B' : '#BDBAB0', bg: s.active === id ? '#EDEBE4' : 'transparent'
+    }));
+    const filters = ['All', 'AI', 'PropTech', 'FinTech', 'Collaboration'].map(f => {
+      const on = s.filter === f;
+      return { label: f, count: f === 'All' ? PROJECTS.length : PROJECTS.filter(p => p.cats.includes(f)).length, pick: () => this.setState({ filter: f }), pressed: on ? 'true' : 'false', bg: on ? '#EDEBE4' : 'transparent', fg: on ? '#0C0C0B' : '#EDEBE4', bd: on ? '#EDEBE4' : 'rgba(237,235,228,.18)' };
+    });
+    const match = p => s.filter === 'All' || p.cats.includes(s.filter);
+    const gridProjects = PROJECTS.slice(1).filter(match).map(p => ({
+      ...p, slot: 'proj-' + p.id, placeholder: p.name + ' — screenshot (4:3)', aria: 'Open details for ' + p.name, open: () => this.setState({ open: p.id })
+    }));
+
+    const op = PROJECTS.find(p => p.id === s.open) || PROJECTS[0];
+    const oi = PROJECTS.indexOf(op);
+    const L = PROJECTS.length;
+
+    let skillKicker = 'Hover or tap a skill', skillText = 'See where each one shows up in real, shipped product work.';
+    if (s.skill) {
+      const key = ALIAS[s.skill] || s.skill;
+      const used = PROJECTS.filter(p => p.stack.includes(key)).map(p => p.name);
+      const parts = [];
+      if (NOTES[s.skill]) parts.push(NOTES[s.skill]);
+      if (used.length) parts.push('Shipped in ' + used.join(' · ') + '.');
+      if (!parts.length) parts.push(SKILLS.find(c => c.items.includes(s.skill)).blurb + '.');
+      skillKicker = s.skill + (TOP[s.skill] ? ' · top skill' : '');
+      skillText = parts.join(' ');
+    }
+    const skillCats = SKILLS.map(c => ({
+      title: c.title, blurb: c.blurb, count: String(c.items.length).padStart(2, '0'),
+      items: c.items.map(name => {
+        const on = s.skill === name;
+        return { name, top: !!TOP[name], aria: name + (TOP[name] ? ' (top skill)' : ''), pick: () => { if (this.state.skill !== name) this.setState({ skill: name }); }, bg: on ? '#FF6B2C' : 'transparent', fg: on ? '#0C0C0B' : '#EDEBE4', bd: on ? '#FF6B2C' : 'rgba(237,235,228,.18)' };
+      })
+    }));
+
+    const mine = s.mode === 'mine';
+    const marqueeBase = ['Design systems', 'React', 'Next.js', 'Angular', 'TypeScript', 'Accessible by default', 'Figma to production', 'PropTech', 'FinTech', 'AI-assisted delivery'];
+
+    return {
+      wide: !s.narrow, navItems, time: s.time || '—',
+      heroRef: this.heroRef, ringRef: this.ringRef, barRef: this.barRef, tlRef: this.tlRef, tlFillRef: this.tlFillRef, marqRef: this.marqRef, handoffRef: this.handoffRef, panelRef: this.panelRef,
+      marquee: marqueeBase.concat(marqueeBase),
+      setUsual: () => this.setState({ mode: 'usual', touched: true }), setMine: () => this.setState({ mode: 'mine', touched: true }),
+      usualPressed: mine ? 'false' : 'true', minePressed: mine ? 'true' : 'false',
+      usualBg: mine ? 'transparent' : '#EDEBE4', usualFg: mine ? '#BDBAB0' : '#0C0C0B',
+      mineBg: mine ? '#FF6B2C' : 'transparent', mineFg: mine ? '#0C0C0B' : '#BDBAB0',
+      usualOp: mine ? 0 : 1, mineOp: mine ? 1 : 0, mineScale: mine ? 1 : 0,
+      caption: mine ? 'No Figma file over the wall. The person who drew the screen is the person who ships it.' : '“That’s not how I designed it.” — every QA round, somewhere.',
+      filters, showFeatured: match(PROJECTS[0]), featStack: PROJECTS[0].stack, openFeatured: () => this.setState({ open: 'tender' }), gridProjects,
+      hasOpen: !!s.open, m: op, close: () => this.setState({ open: null }), stop: e => e.stopPropagation(),
+      prev: () => this.step(-1), next: () => this.step(1),
+      prevName: PROJECTS[(oi - 1 + L) % L].name, nextName: PROJECTS[(oi + 1) % L].name,
+      skillKicker, skillText, skillCats,
+      copyEmail: this.copyEmail, copyLabel: s.copied ? 'Copied to clipboard' : 'Click to copy'
+    };
+  }
+}
+</script>
+</body>
+</html>
