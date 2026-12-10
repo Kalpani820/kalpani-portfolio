@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kalpani820.github.io/kalpani-portfolio/">
 <script src="./support.js"></script>
+<meta name="claude:search" content="A dark, editorial personal portfolio for a UI/UX engineer and frontend developer. Visitors read about her approach, browse shipped products, UX research studies and case studies, her experience timeline, skills and a flip-book FAQ, then get in touch. Amber accents, large serif and sans headlines.">
 </head>
 <body>
 <x-dc>
@@ -18,7 +21,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Kalpani Nimeshika | Senior UI/UX Engineer &amp; Frontend Developer">
 <meta property="og:description" content="Kalpani Nimeshika is a Senior UI/UX Engineer and Frontend Developer in Colombo, Sri Lanka. She designs and builds accessible products in React, Next.js and Angular for PropTech and FinTech teams.">
-<meta property="og:image" content="./assets/kalpani-cutout.png">
+<meta property="og:image" content="https://kalpani820.github.io/kalpani-portfolio/assets/kalpani-cutout.png">
 <meta property="og:image:alt" content="Portrait of Kalpani Nimeshika">
 <meta property="og:locale" content="en_US">
 <meta property="profile:first_name" content="Kalpani">
@@ -49,7 +52,7 @@ button{font-family:inherit}
   <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
     <div style="display:flex;align-items:center;gap:2px">
       <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
-        <a href="{{ n.href }}" style="padding:9px 14px;border-radius:999px;font-size:14px;color:{{ n.fg }};background:{{ n.bg }};transition:color .2s,background .2s">{{ n.label }}</a>
+        <a href="{{ n.href }}" style="padding:9px 12px;border-radius:999px;font-size:14px;white-space:nowrap;color:{{ n.fg }};background:{{ n.bg }};transition:color .2s,background .2s">{{ n.label }}</a>
       </sc-for>
     </div>
   </sc-if>
@@ -348,10 +351,88 @@ button{font-family:inherit}
   </div>
 </section>
 
+<section id="research" data-screen-label="Research" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#EDEBE4;color:#121211">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:56px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px 48px">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">(03) Research</span>
+        <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">Research that<br><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#8A5A00">changes the product.</em></h2>
+      </div>
+      <p data-reveal="120" style="margin:0;max-width:400px;font-size:17px;line-height:1.65;color:#57544C;text-wrap:pretty">Two studies, start to finish: who I spoke to, what I tested, and what the findings changed.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px">
+      <a href="./case-studies/aptitude-hr.html" data-reveal="0" data-cursor="Read" aria-label="Aptitude HR: Understanding human trust in AI-powered recruitment. Read the research." style="display:flex;flex-direction:column;background:#F7F2E6;border:1px solid rgba(18,18,17,.10);border-radius:28px;overflow:hidden;color:#121211;transition:border-color .3s, transform .5s cubic-bezier(.2,.7,.1,1), box-shadow .5s" style-hover="border-color:rgba(138,90,0,.5);transform:translateY(-6px);box-shadow:0 30px 60px rgba(18,18,17,.12);color:#121211">
+        <span aria-hidden="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:16/9;padding:clamp(20px,2.6vw,32px);box-sizing:border-box;overflow:hidden;background-color:#0A1424;background-image:linear-gradient(rgba(127,178,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(127,178,255,.12) 1px,transparent 1px);background-size:32px 32px">
+          <span style="position:absolute;right:-8px;top:-34px;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(150px,16vw,220px);line-height:1;color:rgba(127,178,255,.16)">01</span>
+          <span style="position:relative;align-self:flex-start;padding:8px 12px;border-radius:999px;border:1px solid #7FB2FF;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#7FB2FF">01 · Primary UX research</span>
+          <span style="position:relative;font-family:'Instrument Serif',serif;font-size:clamp(38px,4.4vw,64px);line-height:.95;letter-spacing:-.01em;color:#EDEBE4">Aptitude HR</span>
+        </span>
+        <span style="flex:1;display:flex;flex-direction:column;gap:18px;padding:clamp(22px,2.6vw,32px)">
+          <span style="font-size:clamp(22px,2vw,27px);font-weight:500;line-height:1.2;letter-spacing:-.02em;text-wrap:balance">Understanding human trust in AI-powered recruitment</span>
+          <span style="display:flex;flex-wrap:wrap;gap:6px"><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(18,18,17,.18);font:500 12px/1 'Geist Mono',monospace;color:#57544C">HR manager interviews</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(18,18,17,.18);font:500 12px/1 'Geist Mono',monospace;color:#57544C">Candidate testing</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(18,18,17,.18);font:500 12px/1 'Geist Mono',monospace;color:#57544C">Human–AI interaction</span></span>
+          <span style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid rgba(18,18,17,.10);font-size:15px;font-weight:500"><span>Read the research</span><span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#121211;color:#F4B024;font-size:18px">→</span></span>
+        </span>
+      </a>
+      <a href="./case-studies/allplay.html" data-reveal="100" data-cursor="Read" aria-label="AllPlay: Designing for a more inclusive world. Read the research." style="display:flex;flex-direction:column;background:#F7F2E6;border:1px solid rgba(18,18,17,.10);border-radius:28px;overflow:hidden;color:#121211;transition:border-color .3s, transform .5s cubic-bezier(.2,.7,.1,1), box-shadow .5s" style-hover="border-color:rgba(138,90,0,.5);transform:translateY(-6px);box-shadow:0 30px 60px rgba(18,18,17,.12);color:#121211">
+        <span aria-hidden="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:16/9;padding:clamp(20px,2.6vw,32px);box-sizing:border-box;overflow:hidden;background-color:#0A1424;background-image:linear-gradient(rgba(127,178,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(127,178,255,.12) 1px,transparent 1px);background-size:32px 32px">
+          <span style="position:absolute;right:-8px;top:-34px;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(150px,16vw,220px);line-height:1;color:rgba(127,178,255,.16)">02</span>
+          <span style="position:relative;align-self:flex-start;padding:8px 12px;border-radius:999px;border:1px solid #7FB2FF;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#7FB2FF">02 · Discovery &amp; evaluative UX research</span>
+          <span style="position:relative;font-family:'Instrument Serif',serif;font-size:clamp(38px,4.4vw,64px);line-height:.95;letter-spacing:-.01em;color:#EDEBE4">AllPlay</span>
+        </span>
+        <span style="flex:1;display:flex;flex-direction:column;gap:18px;padding:clamp(22px,2.6vw,32px)">
+          <span style="font-size:clamp(22px,2vw,27px);font-weight:500;line-height:1.2;letter-spacing:-.02em;text-wrap:balance">Designing for a more inclusive world</span>
+          <span style="display:flex;flex-wrap:wrap;gap:6px"><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(18,18,17,.18);font:500 12px/1 'Geist Mono',monospace;color:#57544C">Accessibility</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(18,18,17,.18);font:500 12px/1 'Geist Mono',monospace;color:#57544C">Journey analysis</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(18,18,17,.18);font:500 12px/1 'Geist Mono',monospace;color:#57544C">Heuristic evaluation</span></span>
+          <span style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid rgba(18,18,17,.10);font-size:15px;font-weight:500"><span>Read the research</span><span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#121211;color:#F4B024;font-size:18px">→</span></span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="cases" data-screen-label="Case studies" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#0C0C0B">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:56px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px 48px">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(04) Case studies</span>
+        <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">From insight<br><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#F4B024">to interface.</em></h2>
+      </div>
+      <p data-reveal="120" style="margin:0;max-width:400px;font-size:17px;line-height:1.65;color:#A3A097;text-wrap:pretty">Two products where what users told me shaped what I designed, and then built.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px">
+      <a href="./case-studies/tender-assist.html" data-reveal="0" data-cursor="Read" aria-label="Tender Assist: From complexity to clarity. Read the case study." style="display:flex;flex-direction:column;background:#141412;border:1px solid rgba(237,235,228,.10);border-radius:28px;overflow:hidden;color:#EDEBE4;transition:border-color .3s, transform .5s cubic-bezier(.2,.7,.1,1), box-shadow .5s" style-hover="border-color:rgba(244,176,36,.45);transform:translateY(-6px);box-shadow:0 30px 60px rgba(0,0,0,.45);color:#EDEBE4">
+        <span aria-hidden="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:16/9;padding:clamp(20px,2.6vw,32px);box-sizing:border-box;overflow:hidden;background:radial-gradient(520px 300px at 85% 0%, rgba(244,176,36,.30), transparent 65%), radial-gradient(400px 260px at 0% 100%, rgba(244,176,36,.10), transparent 70%), #1B1A16">
+          <span style="position:absolute;right:-8px;top:-34px;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(150px,16vw,220px);line-height:1;color:rgba(244,176,36,.12)">03</span>
+          <span style="position:relative;align-self:flex-start;padding:8px 12px;border-radius:999px;border:1px solid #F4B024;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#F4B024">03 · UX engineering case study</span>
+          <span style="position:relative;font-family:'Instrument Serif',serif;font-size:clamp(38px,4.4vw,64px);line-height:.95;letter-spacing:-.01em;color:#EDEBE4">Tender Assist</span>
+        </span>
+        <span style="flex:1;display:flex;flex-direction:column;gap:18px;padding:clamp(22px,2.6vw,32px)">
+          <span style="font-size:clamp(22px,2vw,27px);font-weight:500;line-height:1.2;letter-spacing:-.02em;text-wrap:balance">From complexity to clarity</span>
+          <span style="display:flex;flex-wrap:wrap;gap:6px"><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#A3A097">Product discovery</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#A3A097">Human–AI interaction</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#A3A097">Design engineering</span></span>
+          <span style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid rgba(237,235,228,.10);font-size:15px;font-weight:500"><span>Read the case study</span><span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#F4B024;color:#0C0C0B;font-size:18px">→</span></span>
+        </span>
+      </a>
+      <a href="./case-studies/conveyancing-platform.html" data-reveal="100" data-cursor="Read" aria-label="Enterprise Conveyancing Platform: Making complexity usable. Read the case study." style="display:flex;flex-direction:column;background:#141412;border:1px solid rgba(237,235,228,.10);border-radius:28px;overflow:hidden;color:#EDEBE4;transition:border-color .3s, transform .5s cubic-bezier(.2,.7,.1,1), box-shadow .5s" style-hover="border-color:rgba(244,176,36,.45);transform:translateY(-6px);box-shadow:0 30px 60px rgba(0,0,0,.45);color:#EDEBE4">
+        <span aria-hidden="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:16/9;padding:clamp(20px,2.6vw,32px);box-sizing:border-box;overflow:hidden;background:radial-gradient(520px 300px at 85% 0%, rgba(244,176,36,.30), transparent 65%), radial-gradient(400px 260px at 0% 100%, rgba(244,176,36,.10), transparent 70%), #1B1A16">
+          <span style="position:absolute;right:-8px;top:-34px;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(150px,16vw,220px);line-height:1;color:rgba(244,176,36,.12)">04</span>
+          <span style="position:relative;align-self:flex-start;padding:8px 12px;border-radius:999px;border:1px solid #F4B024;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#F4B024">04 · Enterprise UX engineering case study</span>
+          <span style="position:relative;font-family:'Instrument Serif',serif;font-size:clamp(38px,4.4vw,64px);line-height:.95;letter-spacing:-.01em;color:#EDEBE4">Enterprise Conveyancing Platform</span>
+        </span>
+        <span style="flex:1;display:flex;flex-direction:column;gap:18px;padding:clamp(22px,2.6vw,32px)">
+          <span style="font-size:clamp(22px,2vw,27px);font-weight:500;line-height:1.2;letter-spacing:-.02em;text-wrap:balance">Making complexity usable</span>
+          <span style="display:flex;flex-wrap:wrap;gap:6px"><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#A3A097">Continuous discovery</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#A3A097">Data integrity</span><span style="padding:6px 11px;border-radius:999px;border:1px solid rgba(237,235,228,.16);font:500 12px/1 'Geist Mono',monospace;color:#A3A097">Legacy modernisation</span></span>
+          <span style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid rgba(237,235,228,.10);font-size:15px;font-weight:500"><span>Read the case study</span><span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#F4B024;color:#0C0C0B;font-size:18px">→</span></span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section id="experience" data-screen-label="Experience" style="padding:clamp(96px,12vw,168px) clamp(20px,5vw,72px);background:#EDEBE4;color:#121211">
   <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
     <div style="display:flex;flex-direction:column;gap:20px">
-      <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">(03) Experience</span>
+      <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#57544C">(05) Experience</span>
       <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">Five years,<br><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#8A5A00">one thread.</em></h2>
     </div>
 
@@ -487,7 +568,7 @@ button{font-family:inherit}
   <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px">
       <div style="display:flex;flex-direction:column;gap:20px">
-        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(04) Skills</span>
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(06) Skills</span>
         <h2 data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.045em">Both sides<br><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#F4B024">of the handoff.</em></h2>
       </div>
       <span data-reveal="120" style="display:flex;align-items:center;gap:8px;font:500 12px/1 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#A3A097"><span style="width:7px;height:7px;border-radius:50%;background:#F4B024"></span>Top skills on LinkedIn</span>
@@ -521,7 +602,7 @@ button{font-family:inherit}
   <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(56px,6vw,88px)">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px 48px">
       <div style="display:flex;flex-direction:column;gap:20px">
-        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(05) FAQ</span>
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A3A097">(07) FAQ</span>
         <h2 id="faq-title" data-reveal="60" style="margin:0;font-weight:600;font-size:clamp(40px,5.6vw,84px);line-height:.96;letter-spacing:-.045em">Questions I get <em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#F4B024">asked a lot.</em></h2>
       </div>
       <p data-reveal="120" style="margin:0;max-width:380px;font-size:17px;line-height:1.65;color:#A3A097">I wrote the answers down like a little book. Grab a page corner and flip through, or jump straight to the question you care about.</p>
@@ -701,7 +782,7 @@ button{font-family:inherit}
   <div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(56px,8vw,96px)">
     <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px">
       <div style="flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px;position:relative;z-index:1">
-        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase">(06) Contact</span>
+        <span data-reveal="0" style="font:500 12px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase">(08) Contact</span>
         <p data-reveal="60" style="margin:0;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(30px,4vw,56px);line-height:1.05">Need a designer and an engineer?</p>
         <h2 data-reveal="120" style="margin:0;font-weight:600;font-size:clamp(84px,13.5vw,220px);line-height:.82;letter-spacing:-.06em">Hire one.</h2>
       </div>
@@ -873,7 +954,7 @@ class Component extends DCLogic {
     const on = (t, e, f, o) => { t.addEventListener(e, f, o); this._c.push(() => t.removeEventListener(e, f, o)); };
     const tick = () => { try { const t = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }).format(new Date()); if (t !== this.state.time) this.setState({ time: t }); } catch (e) {} };
     tick(); const iv = setInterval(tick, 15000); this._c.push(() => clearInterval(iv));
-    const rs = () => { const n = innerWidth < 820; if (n !== this.state.narrow) this.setState({ narrow: n }); };
+    const rs = () => { const n = innerWidth < 1000; if (n !== this.state.narrow) this.setState({ narrow: n }); };
     rs(); on(window, 'resize', rs);
     const rb = () => { const n = innerWidth < 980; if (n !== this.state.bookNarrow) this.setState({ bookNarrow: n }); }; rb(); on(window, 'resize', rb);
     this.initBook();
@@ -979,7 +1060,7 @@ class Component extends DCLogic {
   }
 
   initScroll(on) {
-    const ids = ['about', 'work', 'experience', 'skills', 'contact'];
+    const ids = ['about', 'work', 'research', 'cases', 'experience', 'skills', 'contact'];
     const f = () => {
       const d = document.documentElement, p = scrollY / Math.max(1, d.scrollHeight - innerHeight);
       if (this.barRef.current) this.barRef.current.style.transform = `scaleX(${Math.min(1, p).toFixed(4)})`;
@@ -1282,7 +1363,7 @@ class Component extends DCLogic {
 
   renderVals() {
     const s = this.state;
-    const navItems = [['about', 'About'], ['work', 'Work'], ['experience', 'Experience'], ['skills', 'Skills'], ['contact', 'Contact']].map(([id, label]) => ({
+    const navItems = [['about', 'About'], ['work', 'Work'], ['research', 'Research'], ['cases', 'Case studies'], ['experience', 'Experience'], ['skills', 'Skills'], ['contact', 'Contact']].map(([id, label]) => ({
       href: '#' + id, label, fg: s.active === id ? '#0C0C0B' : '#BDBAB0', bg: s.active === id ? '#EDEBE4' : 'transparent'
     }));
     const filters = ['All', 'AI', 'PropTech', 'FinTech', 'Collaboration'].map(f => {
