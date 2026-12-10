@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aptitude HR: Understanding human trust in AI-powered recruitment | UX research by Kalpani Nimeshika</title>
+<meta name="description" content="Discovery and evaluative UX research for Aptitude HR: how AI-assisted recruitment can reduce operational complexity while supporting candidate confidence, transparent assessments and human oversight.">
+<meta name="author" content="Kalpani Nimeshika">
+<!-- Remove noindex once publication is confirmed with the client. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Aptitude HR: Understanding human trust in AI-powered recruitment">
+<meta property="og:description" content="A UX research case study on human–AI trust, candidate experience and evidence-supported recruitment decisions.">
+<meta property="og:image" content="https://kalpani820.github.io/kalpani-portfolio/case-studies/images/aptitude/aptitude-01-project-cover.jpg">
+<meta property="og:image:alt" content="Aptitude HR research project cover">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kalpani820.github.io/kalpani-portfolio/case-studies/aptitude-hr.html">
+<meta property="og:url" content="https://kalpani820.github.io/kalpani-portfolio/case-studies/aptitude-hr.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./research.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Understanding human trust in AI-powered recruitment","about":"UX research for Aptitude HR","author":{"@type":"Person","name":"Kalpani Nimeshika","jobTitle":"Senior UI/UX Engineer"},"datePublished":"2026","inLanguage":"en-GB","keywords":"UX research, human-AI interaction, recruitment, HRTech, usability evaluation, research synthesis, design engineering"}</script>
+</head>
+<body class="t-aptitude">
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="bar">
+  <a class="logo" href="../index.html#top" aria-label="Kalpani Nimeshika, home">Kalpani<em>N.</em></a>
+  <nav aria-label="Primary">
+    <a class="hide-sm" href="../index.html#work">Work</a>
+    <a href="../index.html#research">Research</a>
+    <a class="hide-sm" href="../index.html#cases">Case studies</a>
+    <a class="cta" href="../index.html#contact">Contact</a>
+  </nav>
+  <span class="progress" data-progress aria-hidden="true"></span>
+</header>
+
+<main id="content">
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="title">
+  <div class="hero-panel split">
+    <div class="hero-text">
+      <span class="client">
+        <span class="client-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span>
+        <span><b>Aptitude HR</b><small>HRTech · AI SaaS</small></span>
+      </span>
+      <span class="mono eyebrow">Selected UX research / 2026</span>
+      <h1 id="title">Understanding human trust in AI-powered recruitment</h1>
+      <p class="lede">Exploring how AI-assisted recruitment can reduce operational complexity while supporting candidate confidence, transparent assessments and meaningful human oversight.</p>
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Senior UI/UX Engineer</dd></div>
+        <div><dt>Research</dt><dd>Discovery &amp; evaluative research</dd></div>
+        <div><dt>Industry</dt><dd>HRTech / AI SaaS</dd></div>
+        <div><dt>Market · Year</dt><dd>Australia · 2026</dd></div>
+        <div><dt>Website</dt><dd><a href="https://aptitudehr.com" target="_blank" rel="noopener">aptitudehr.com<span class="sr-only"> (opens in a new tab)</span> ↗</a></dd></div>
+      </dl>
+    </div>
+    <figure class="fig hero-figure">
+      <button class="fig-media" type="button" style="aspect-ratio:875/550" data-full="./images/aptitude/aptitude-01-project-cover.jpg" data-title="Aptitude HR project cover" aria-label="Enlarge image: full Aptitude HR project cover">
+        <img src="./images/aptitude/aptitude-01-project-cover-visual-560.jpg" srcset="./images/aptitude/aptitude-01-project-cover-visual-560.jpg 560w, ./images/aptitude/aptitude-01-project-cover-visual.jpg 875w" sizes="(min-width:900px) 460px, 100vw" alt="Conceptual illustration: a spoken interview panel with a voice waveform, an AI interview report card showing a fictional 94% role-fit example, and a human decision card with Shortlist and Not a fit buttons." loading="eager" fetchpriority="high" decoding="async">
+        <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+      </button>
+      <figcaption>Concept illustration. The role-fit score is a fictional example.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scope" aria-label="Competencies and confidentiality">
+  <ul class="chips" aria-label="Core competencies">
+    <li>User research</li><li>Human–AI interaction</li><li>Usability evaluation</li><li>Research synthesis</li><li>Product strategy</li><li>Design engineering</li>
+  </ul>
+  <aside class="notice" role="note" aria-labelledby="conf-title">
+    <span class="notice-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+    <div>
+      <h2 id="conf-title">A note on confidentiality</h2>
+      <p><em>This case study presents a high-level account of my research and design contributions. Internal research materials, participant information and proprietary product details have been withheld to respect client confidentiality. Supporting visuals are reconstructions, and any data in them is fictional.</em></p>
+    </div>
+  </aside>
+  <div class="legend" aria-label="How work is labelled on this page">
+    <span>How to read this page:</span>
+    <span class="st st-imp">Completed</span>
+    <span class="st st-pro">Research-informed recommendation</span>
+    <span class="st st-hyp">Synthesis</span>
+    <span class="st st-fut">Proposed validation</span>
+  </div>
+</section>
+
+<div class="layout">
+  <aside class="toc" aria-label="On this page">
+    <span class="mono toc-title">On this page</span>
+    <span class="read" data-read-time>7 min read</span>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#approach">Research approach</a></li>
+      <li><a href="#people">Understanding people</a></li>
+      <li><a href="#insights">Insights &amp; decisions</a></li>
+      <li><a href="#human-ai">Human–AI interaction</a></li>
+      <li><a href="#engineering">Design engineering</a></li>
+      <li><a href="#evaluation">Evaluation &amp; outcomes</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ol>
+  </aside>
+
+  <article class="article" data-article>
+
+    <!-- 1 · Overview -->
+    <section class="sec" id="overview" aria-labelledby="h-overview">
+      <div class="sec-head">
+        <span class="mono kick">01 · Overview</span>
+        <h2 id="h-overview">Where automation meets human judgement</h2>
+      </div>
+      <p>Aptitude HR is an AI-assisted recruitment platform that supports first-round screening through structured spoken interviews, candidate evaluation and evidence-supported application reports.</p>
+      <p>Automation can take repetitive work off recruiters' plates, but it also raises real questions about trust, transparency, accessibility and accountability. My involvement spanned product research, experience evaluation, recruitment workflow analysis, website strategy, design exploration and frontend implementation.</p>
+      <p>Rather than focusing only on how the technology worked, I looked at how people could understand it, interact with it and make informed decisions with its support.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/aptitude/aptitude-02-research-overview.jpg" data-title="Research overview" aria-label="Enlarge image: Research overview">
+          <img src="./images/aptitude/aptitude-02-research-overview-960.jpg" srcset="./images/aptitude/aptitude-02-research-overview-960.jpg 960w, ./images/aptitude/aptitude-02-research-overview.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Research at a glance: four strands of work (product audit, website strategy, user journeys, trust and validation) covering experience review, content clarity, decision confidence and candidate experience." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption>Research overview.</figcaption>
+      </figure>
+
+      <div class="sub">
+        <h3 class="hd">Efficiency alone is not enough</h3>
+        <p>Recruiters need to manage application volumes and make informed decisions. Candidates need to understand what's expected of them and how technology takes part in their evaluation. Putting AI into that relationship creates a new experience challenge: balancing operational efficiency with human confidence.</p>
+        <blockquote class="question">
+          <p>How might we simplify first-round recruitment through AI, while making sure candidates feel informed and hiring teams stay in control of their decisions?</p>
+          <footer class="mono">Central research question</footer>
+        </blockquote>
+        <ol class="editorial" aria-label="Research focus areas">
+          <li><h4><span>Area 01</span>Recruitment efficiency</h4><p>Understanding repetitive tasks, coordination requirements and how decisions actually get made.</p></li>
+          <li><h4><span>Area 02</span>Candidate experience</h4><p>Exploring interview expectations, accessibility, uncertainty and communication.</p></li>
+          <li><h4><span>Area 03</span>Human–AI trust</h4><p>Investigating how recommendations, supporting evidence and human oversight should be communicated.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2 · Research approach -->
+    <section class="sec" id="approach" aria-labelledby="h-approach">
+      <div class="sec-head">
+        <span class="mono kick">02 · Research approach</span>
+        <h2 id="h-approach">Understanding the problem from more than one side</h2>
+      </div>
+      <p>I combined discovery and evaluative methods to understand recruitment from both the employer's and the candidate's perspective.</p>
+      <div class="grid g2">
+        <div class="item"><span class="mono n">Primary research · employers</span><h3>HR manager interviews</h3><p>I took part in interviews with HR professionals to understand their recruitment practices, operational challenges and expectations of AI-assisted screening.</p><span><span class="st st-imp">Completed</span></span></div>
+        <div class="item"><span class="mono n">Primary research · candidates</span><h3>Candidate testing</h3><p>I took part in evaluating the interview experience with real candidates, looking at interaction clarity, accessibility and the overall interview journey.</p><span><span class="st st-imp">Completed</span></span></div>
+      </div>
+      <ol class="list" aria-label="Supporting methods">
+        <li><span class="n mono">03</span><span><b>Expert usability evaluation.</b> Reviewing existing workflows for usability, consistency, information hierarchy and decision-support issues.</span></li>
+        <li><span class="n mono">04</span><span><b>Competitive and secondary research.</b> Recruitment practices, competing solutions, market expectations and emerging approaches to AI-assisted hiring.</span></li>
+        <li><span class="n mono">05</span><span><b>Journey and workflow analysis.</b> Mapping recruiter and candidate experiences to find friction, dependencies and chances to simplify.</span></li>
+        <li><span class="n mono">06</span><span><b>Accessibility evaluation.</b> Interaction patterns, responsive behaviour and accessibility needs in the digital interview experience.</span></li>
+        <li><span class="n mono">07</span><span><b>Continuous evaluation.</b> Revisiting the redesigned experience against requirements, research recommendations and implementation constraints.</span></li>
+      </ol>
+      <details class="more">
+        <summary>What I can and can't share about the methods</summary>
+        <div class="in">
+          <p>Participant details, interview recordings, transcripts and internal research reports belong to the client and stay private. I describe the activities I took part in, not study protocols, sample sizes or individual findings.</p>
+          <p>Where this page describes insights, they're a high-level synthesis of the research and product evaluation, not direct quotations or measured results.</p>
+        </div>
+      </details>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/aptitude/aptitude-03-research-approach.jpg" data-title="Research approach" aria-label="Enlarge image: Research approach">
+          <img src="./images/aptitude/aptitude-03-research-approach-960.jpg" srcset="./images/aptitude/aptitude-03-research-approach-960.jpg 960w, ./images/aptitude/aptitude-03-research-approach.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Evaluation approach in five steps: expert review, journey mapping, accessibility checks, insight synthesis and design direction." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Expert evaluation approach.</b> Shows the evaluative strand; the primary research above is described in text.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 3 · Understanding people -->
+    <section class="sec" id="people" aria-labelledby="h-people">
+      <div class="sec-head">
+        <span class="mono kick">03 · Understanding people</span>
+        <div class="row"><h2 id="h-people">Who the hiring process has to work for</h2><span class="st st-hyp">Research-informed synthesis</span></div>
+      </div>
+      <p>A good recruitment experience supports people with different responsibilities, expectations and familiarity with AI. They use the same product ecosystem, but each defines success differently, and that difference shaped how I approached product communication, information architecture and interaction design.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/aptitude/aptitude-04-user-ecosystem.jpg" data-title="User ecosystem" aria-label="Enlarge image: User ecosystem">
+          <img src="./images/aptitude/aptitude-04-user-ecosystem-960.jpg" srcset="./images/aptitude/aptitude-04-user-ecosystem-960.jpg 960w, ./images/aptitude/aptitude-04-user-ecosystem.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="User ecosystem with four groups around the product. HR managers: goal, save time on hiring; need, a clear, trusted overview. Recruiters: goal, move top talent forward; need, simple, faster workflows. Hiring managers: goal, compare candidates quickly; need, reliable evidence to review. Candidates: goal, understand the process; need, a transparent, fair experience." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Audience map.</b> A research-informed synthesis, not formally validated personas.</figcaption>
+      </figure>
+
+      <div class="sub">
+        <h3 class="hd">Looking beyond individual screens</h3>
+        <p>I treated recruitment as a connected journey rather than a series of separate interfaces.</p>
+        <div class="grid g2">
+          <div class="item"><h3>Recruiter-side risks</h3><p>Fragmented tasks, automated actions that weren't clearly explained, and difficulty comparing information consistently.</p></div>
+          <div class="item"><h3>Candidate-side considerations</h3><p>Uncertainty about the interview, technical barriers, accessibility needs and expectations about AI-assisted evaluation.</p></div>
+        </div>
+        <p>Mapping both sides showed where clearer communication and better interaction design could support the whole experience.</p>
+        <figure class="fig">
+          <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/aptitude/aptitude-06-dual-user-journeys.jpg" data-title="Recruiter and candidate journeys" aria-label="Enlarge image: Recruiter and candidate journeys">
+            <img src="./images/aptitude/aptitude-06-dual-user-journeys-960.jpg" srcset="./images/aptitude/aptitude-06-dual-user-journeys-960.jpg 960w, ./images/aptitude/aptitude-06-dual-user-journeys.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Two journeys side by side. Recruiter: create role, add candidates, review reports, decide next step; friction themes: too many steps and unclear comparison. Candidate: receive invite, choose a time, join interview, wait for outcome; friction themes: unclear expectations and interview anxiety." loading="lazy" decoding="async">
+            <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+          </button>
+          <figcaption><b>Journey map.</b> Friction points are research themes and potential risks, not measured drop-offs.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4 · Insights & decisions -->
+    <section class="sec" id="insights" aria-labelledby="h-insights">
+      <div class="sec-head">
+        <span class="mono kick">04 · Insights &amp; decisions</span>
+        <h2 id="h-insights">What the experience needed to get right</h2>
+      </div>
+      <p>The research and evaluation came together into four experience priorities.</p>
+      <ol class="findings">
+        <li class="finding"><span class="n" aria-hidden="true">01</span><h3>Evidence matters more than an isolated score</h3><span></span><p class="txt">An AI-generated assessment should help people understand the information behind a recommendation, not ask them to accept a number without context.</p></li>
+        <li class="finding"><span class="n" aria-hidden="true">02</span><h3>Human control must stay visible</h3><span></span><p class="txt">Automation should support recruitment decisions without hiding accountability or the role of the hiring team.</p></li>
+        <li class="finding"><span class="n" aria-hidden="true">03</span><h3>Candidate confidence starts before the interview</h3><span></span><p class="txt">Clear preparation guidance, expectations and an honest explanation of AI's part in the process can reduce unnecessary uncertainty.</p></li>
+        <li class="finding"><span class="n" aria-hidden="true">04</span><h3>Consistency supports understanding</h3><span></span><p class="txt">Predictable navigation, terminology, workflow states and structure matter when people are reviewing consequential information.</p></li>
+      </ol>
+      <p class="note"><span class="st st-hyp">Synthesis</span> These priorities are a high-level synthesis of the research and product evaluation. They are not participant quotations or measured behavioural outcomes.</p>
+
+      <div class="sub">
+        <h3 class="hd">Turning observations into decisions</h3>
+        <p>Research is only valuable if it changes something. I translated each theme into a recommendation that weighed user needs, business goals and what could realistically be built. These recommendations shaped my design exploration and the website strategy.</p>
+        <div class="table-wrap">
+          <table class="stack">
+            <caption>From research theme to design recommendation</caption>
+            <thead><tr><th scope="col">Research theme</th><th scope="col">Design recommendation</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Assessment transparency</th><td data-l="Recommendation">Present supporting evidence alongside recommendations.</td></tr>
+              <tr><th scope="row">Workflow uncertainty</th><td data-l="Recommendation">Communicate automated actions and next steps clearly.</td></tr>
+              <tr><th scope="row">Candidate preparation</th><td data-l="Recommendation">Explain the interview process before candidates take part.</td></tr>
+              <tr><th scope="row">Recruitment complexity</th><td data-l="Recommendation">Remove unnecessary interactions and organise information better.</td></tr>
+              <tr><th scope="row">Product understanding</th><td data-l="Recommendation">Lead website messaging with real recruitment challenges, not the technology alone.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="fig">
+          <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/aptitude/aptitude-08-design-direction.jpg" data-title="Design direction" aria-label="Enlarge image: Design direction">
+            <img src="./images/aptitude/aptitude-08-design-direction-960.jpg" srcset="./images/aptitude/aptitude-08-design-direction-960.jpg 960w, ./images/aptitude/aptitude-08-design-direction.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Design direction under one principle, use AI to support structured review, not replace human judgement: simplify decision-making, make evidence visible, clarify the candidate journey, and reduce friction across steps." loading="lazy" decoding="async">
+            <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+          </button>
+          <figcaption><b>Design direction.</b> How the recommendations came together as product direction.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5 · Human–AI interaction -->
+    <section class="sec" id="human-ai" aria-labelledby="h-hai">
+      <div class="sec-head">
+        <span class="mono kick">05 · Human–AI interaction</span>
+        <h2 id="h-hai">Calibrating trust in AI recommendations</h2>
+      </div>
+      <p>One of the most important questions was how an AI-assisted experience should communicate what it can and can't do. I organised the design direction around four principles, so people can understand the system, question it and use it appropriately.</p>
+      <div class="grid g2">
+        <div class="item"><span class="mono n">Principle 01</span><h3>Transparent recommendations</h3><p>Make the information behind AI-generated assessments understandable and reviewable.</p></div>
+        <div class="item"><span class="mono n">Principle 02</span><h3>Human decision control</h3><p>Keep meaningful human responsibility for recruitment decisions.</p></div>
+        <div class="item"><span class="mono n">Principle 03</span><h3>Candidate clarity</h3><p>Explain how the process works, what's expected and what support is available.</p></div>
+        <div class="item"><span class="mono n">Principle 04</span><h3>Responsible communication</h3><p>Avoid unsupported claims about AI accuracy, fairness or effectiveness.</p></div>
+      </div>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/aptitude/aptitude-07-human-ai-trust-framework.jpg" data-title="Human–AI trust framework" aria-label="Enlarge image: Human–AI trust framework">
+          <img src="./images/aptitude/aptitude-07-human-ai-trust-framework-960.jpg" srcset="./images/aptitude/aptitude-07-human-ai-trust-framework-960.jpg 960w, ./images/aptitude/aptitude-07-human-ai-trust-framework.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Human–AI trust framework: AI-assisted hiring works best when people understand, review and remain in control. Four principles surround it: transparent recommendations, human decision control, candidate clarity and responsible communication." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Human–AI trust framework.</b> A synthesis of my design principles, not a validated trust model.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 6 · Design engineering -->
+    <section class="sec" id="engineering" aria-labelledby="h-eng">
+      <div class="sec-head">
+        <span class="mono kick">06 · Design engineering</span>
+        <h2 id="h-eng">From explaining technology to addressing human problems</h2>
+      </div>
+      <p>The website redesign explored a more problem-led product story. Instead of leading only with AI capabilities, it focused on recruitment challenges, explained the process, and showed how hiring teams could review supporting evidence. My contribution connected market research, stakeholder feedback, experience design and frontend delivery.</p>
+      <ul class="chips" aria-label="Website design direction">
+        <li>Problem-led messaging</li><li>Clearer information architecture</li><li>Recruiter- and candidate-specific content</li><li>Understandable workflow explanations</li><li>Transparent assessment information</li><li>Explicit human decision ownership</li><li>Clearer discovery and conversion paths</li>
+      </ul>
+      <p class="note">The public site is at <a href="https://aptitudehr.com" target="_blank" rel="noopener">aptitudehr.com ↗</a>. It's the work of a wider team; not every current feature was designed or built by me.</p>
+
+      <div class="sub">
+        <h3 class="hd">Research should survive implementation</h3>
+        <p>My frontend background meant I could test proposed experiences against actual product behaviour and technical constraints, and then help turn research-informed decisions into a working web experience, not just recommend them.</p>
+        <div class="spec" role="group" aria-label="What I checked during implementation">
+          <div><span class="c">// what I checked while building, not source code</span></div>
+          <div><span class="k">tools</span>       Figma · React · Vite · CSS · Chrome DevTools</div>
+          <div><span class="k">layout</span>      responsive behaviour across breakpoints</div>
+          <div><span class="k">structure</span>   information hierarchy · component consistency</div>
+          <div><span class="k">states</span>      interaction, loading and error states</div>
+          <div><span class="k">access</span>      accessibility evaluation against WCAG 2.2 AA target</div>
+          <div><span class="k">truth</span>       website claims match confirmed product capabilities</div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3 class="hd">AI speeds up exploration. Evidence drives decisions.</h3>
+        <p>I use Claude and ChatGPT to support research exploration, documentation review, design reasoning and organising complex information. I treat AI as an analytical assistant, never as a source of user evidence. This is how I approach it; not every step was formally documented during the original project.</p>
+        <ol class="pipe" aria-label="My AI-assisted research workflow">
+          <li>Collect relevant evidence<small>Human</small></li>
+          <li>Organise and remove sensitive information<small>Human</small></li>
+          <li class="ai">Explore possible themes<small>AI-assisted</small></li>
+          <li>Check interpretations against sources<small>Human</small></li>
+          <li>Turn verified findings into recommendations<small>Human</small></li>
+          <li>Keep responsibility for decisions<small>Human</small></li>
+        </ol>
+        <p class="note">In recruitment, CVs, transcripts, recordings and assessment results need particular care. Any AI-assisted analysis should use authorised tools with appropriate privacy safeguards.</p>
+      </div>
+    </section>
+
+    <!-- 7 · Evaluation & outcomes -->
+    <section class="sec" id="evaluation" aria-labelledby="h-eval">
+      <div class="sec-head">
+        <span class="mono kick">07 · Evaluation &amp; outcomes</span>
+        <h2 id="h-eval">Delivery wasn't the end of the evaluation</h2>
+      </div>
+      <p>After the redesign, I took part in reviewing the digital experience against requirements, research recommendations and implementation considerations. A finished design doesn't automatically produce a good outcome, so the implemented experience needed its own review.</p>
+      <div class="review" aria-label="Review areas">
+        <div><h3>Messaging review</h3><ul><li>Clarity of product communication</li><li>Alignment with confirmed capabilities</li></ul></div>
+        <div><h3>Core workflow evaluation</h3><ul><li>Consistency across experiences</li><li>Remaining opportunities to refine</li></ul></div>
+        <div><h3>Accessibility assessment</h3><ul><li>Accessibility considerations</li><li>Responsive behaviour</li></ul></div>
+        <div><h3>Release-readiness review</h3><ul><li>Requirements and recommendations</li><li>Implementation considerations</li></ul></div>
+      </div>
+      <p class="note">These are the areas the review covered, not completion results. I don't claim full accessibility compliance or completed release readiness.</p>
+
+      <div class="sub">
+        <h3 class="hd">What the research contributed</h3>
+        <div class="outcomes">
+          <div>
+            <span class="st st-imp">Completed</span>
+            <ul>
+              <li>A clearer understanding of recruiter and candidate needs</li>
+              <li>Structured evaluation of existing workflows</li>
+              <li>Human–AI interaction considerations identified</li>
+              <li>Website design and implementation</li>
+              <li>Continued evaluation of the digital experience</li>
+            </ul>
+          </div>
+          <div>
+            <span class="st st-pro">Research-informed recommendations</span>
+            <ul>
+              <li>Research-informed product positioning</li>
+              <li>Clearer communication and reviewable assessments</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">These are research contributions and design direction, not measured commercial or behavioural improvements. Internal performance measures and detailed findings are confidential.</p>
+      </div>
+
+      <div class="sub">
+        <div class="row" style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><h3 class="hd">Research continues as the product evolves</h3><span class="st st-fut">Proposed further research</span></div>
+        <p>These studies would build on the earlier interviews and candidate testing, not replace them, and would deepen what we know about candidate experience, adoption barriers and how AI-assisted recruitment performs in practice.</p>
+        <div class="table-wrap">
+          <table class="stack">
+            <caption>Proposed further research</caption>
+            <thead><tr><th scope="col">Study</th><th scope="col">What it should tell us</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Buyer interviews</th><td data-l="Purpose">Problems, value and buying criteria, including adoption requirements, workflow expectations and objections to AI-assisted screening.</td></tr>
+              <tr><th scope="row">Homepage clarity test</th><td data-l="Purpose">Whether prospective customers understand the product and its value from the website message.</td></tr>
+              <tr><th scope="row">Candidate usability sessions</th><td data-l="Purpose">Usability friction in the core flow: preparation, accessibility, interview clarity and recovery from technical interruptions.</td></tr>
+              <tr><th scope="row">Pilot validation</th><td data-l="Purpose">Real-world value and adoption with a small group, including operational efficiency and the quality of evidence-supported review.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <details class="more">
+          <summary>Potential measures</summary>
+          <div class="in"><ul class="chips"><li>Task completion</li><li>Comprehension</li><li>Time on task</li><li>Perceived control</li><li>Accessibility barriers</li><li>Workflow efficiency</li></ul></div>
+        </details>
+        <figure class="fig">
+          <button class="fig-media" type="button" style="aspect-ratio:1612/465" data-full="./images/aptitude/aptitude-10-validation-roadmap.jpg" data-title="Proposed further research" aria-label="Enlarge image: Proposed further research">
+            <img src="./images/aptitude/aptitude-10-validation-roadmap-960.jpg" srcset="./images/aptitude/aptitude-10-validation-roadmap-960.jpg 960w, ./images/aptitude/aptitude-10-validation-roadmap.jpg 1612w" sizes="(min-width:1000px) 900px, 100vw" alt="Four proposed studies on a timeline: buyer interviews, a homepage clarity test, candidate usability sessions and pilot validation." loading="lazy" decoding="async">
+            <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+          </button>
+          <figcaption><b>Proposed further research plan.</b> None of these studies has taken place yet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 8 · Reflection -->
+    <section class="sec reflect" id="reflection" aria-labelledby="h-ref">
+      <span class="mono kick">08 · Reflection</span>
+      <h2 id="h-ref">Trust as part of the product</h2>
+      <p>Working on Aptitude HR made it clear to me that an AI-assisted product succeeds on more than the quality of its automation. People need to understand its behaviour, recognise its limits and keep meaningful control over decisions that affect them.</p>
+      <p>Working across research, product design and frontend engineering lets me approach that from both the human and the technical side. When I design with AI, the measure I use is whether people can understand the result, use it well and stand behind the decision.</p>
+      <p class="big">In recruitment, trust is part of the core experience.</p>
+    </section>
+
+  </article>
+</div>
+
+<nav class="pager" aria-label="More research and case studies">
+  <div class="pager-in">
+    <a href="../index.html#research"><span class="mono">← Back</span><span class="t">All research</span><small>Research and case studies overview</small></a>
+    <a href="./allplay.html"><span class="mono">Next · 02 Research →</span><span class="t">AllPlay</span><small>Designing for a more inclusive world</small></a>
+  </div>
+</nav>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Kalpani Nimeshika</span>
+  <span><a href="../index.html#research">All research</a> · <a href="../index.html#contact">Get in touch</a></span>
+</footer>
+
+<dialog class="lb" aria-label="Enlarged image">
+  <div class="lb-bar"><span data-lb-caption></span><button type="button" data-lb-close aria-label="Close enlarged image">✕</button></div>
+  <img alt="">
+</dialog>
+
+<script src="./research.js"></script>
+</body>
+</html>

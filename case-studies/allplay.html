@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AllPlay: Designing for a more inclusive world | UX research by Kalpani Nimeshika</title>
+<meta name="claude:search" content="A light, editorial UX research case study about making inclusion strategies for children easier to find and apply. Readers follow the challenge, methods, journey evaluation, findings, a product decision, accessibility work and a validation roadmap, with a sticky contents list and enlargeable illustrations. Teal accents on white.">
+<meta name="description" content="Discovery and evaluative UX research for AllPlay (Monash University): how digital experiences can make evidence-based inclusion strategies easier to discover, understand and apply.">
+<meta name="author" content="Kalpani Nimeshika">
+<!-- Remove noindex once publication permission from AllPlay / Monash University and JRC Software is confirmed. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AllPlay: Designing for a more inclusive world">
+<meta property="og:description" content="An evaluative UX research case study on inclusive learning, accessibility and evidence-based product decisions.">
+<meta property="og:image" content="https://kalpani820.github.io/kalpani-portfolio/case-studies/images/allplay/allplay-01-project-cover.jpg">
+<meta property="og:image:alt" content="AllPlay research project cover">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kalpani820.github.io/kalpani-portfolio/case-studies/allplay.html">
+<meta property="og:url" content="https://kalpani820.github.io/kalpani-portfolio/case-studies/allplay.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./research.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Designing for a more inclusive world","about":"UX research for AllPlay","author":{"@type":"Person","name":"Kalpani Nimeshika","jobTitle":"Senior UI/UX Engineer"},"datePublished":"2026","inLanguage":"en-GB","keywords":"UX research, inclusive design, heuristic evaluation, research synthesis, information architecture, accessibility, WCAG 2.2"}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="bar">
+  <a class="logo" href="../index.html#top" aria-label="Kalpani Nimeshika, home">Kalpani<em>N.</em></a>
+  <nav aria-label="Primary">
+    <a class="hide-sm" href="../index.html#work">Work</a>
+    <a href="../index.html#research">Research</a>
+    <a class="hide-sm" href="../index.html#cases">Case studies</a>
+    <a class="cta" href="../index.html#contact">Contact</a>
+  </nav>
+  <span class="progress" data-progress aria-hidden="true"></span>
+</header>
+
+<main id="content">
+
+<!-- 01 · Hero -->
+<section class="hero" aria-labelledby="title">
+  <div class="hero-panel">
+    <div class="hero-text">
+      <span class="client">
+        <span class="client-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 5l9 4.5-9 4.5-9-4.5Z"/><path d="M7 11.5V16c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5v-4.5"/></svg></span>
+        <span><b>AllPlay · Monash University</b><small>Delivered with JRC Software</small></span>
+      </span>
+      <span class="mono eyebrow">Selected UX research / 2026</span>
+      <h1 id="title">Designing for a more inclusive world</h1>
+      <p class="lede">An evaluative UX research initiative exploring how digital experiences can better support children, families and educators through accessible information, practical strategies and thoughtful product design.</p>
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Senior UI/UX Engineer: research, experience design and frontend</dd></div>
+        <div><dt>Research type</dt><dd>Discovery &amp; evaluative UX research</dd></div>
+        <div><dt>Industry</dt><dd>Education, accessibility &amp; inclusion</dd></div>
+        <div><dt>Market · Year</dt><dd>Australia · 2026</dd></div>
+      </dl>
+    </div>
+    <figure class="fig hero-figure">
+      <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-01-project-cover.jpg" data-title="AllPlay: Designing for a more inclusive world" aria-label="Enlarge image: AllPlay research project cover">
+          <img src="./images/allplay/allplay-01-project-cover-960.jpg" srcset="./images/allplay/allplay-01-project-cover-960.jpg 960w, ./images/allplay/allplay-01-project-cover.jpg 1672w" sizes="(min-width:1240px) 1100px, 100vw" width="1672" height="941" alt="Illustration of four children, one using a wheelchair and one wearing a hearing aid, sharing a tablet in front of AllPlay screens on a laptop and phone" loading="eager" fetchpriority="high" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+    </figure>
+  </div>
+</section>
+
+<!-- Research scope -->
+<section class="scope" aria-label="Research scope">
+  <ul class="nums">
+    <li><b>40+</b><span>Public pages reviewed</span></li>
+    <li><b>10</b><span>Public documents analysed</span></li>
+    <li><b>5</b><span>Websites evaluated</span></li>
+    <li><b>3</b><span>Representative journeys investigated</span></li>
+  </ul>
+  <aside class="notice" role="note" aria-labelledby="conf-title">
+    <span class="notice-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+    <div>
+      <h2 id="conf-title">Shared with respect for client confidentiality</h2>
+      <p>Original research records, client communications, internal documents and production screens are not published without the client's consent. Findings on this page are summarised and anonymised, and every visual is an illustrative reconstruction, not an original artefact.</p>
+      <p>Happy to walk through my process and decisions in more depth during an interview, within the limits of my confidentiality obligations. <a href="../index.html#contact">Get in touch</a></p>
+    </div>
+  </aside>
+  <div class="legend" aria-label="How evidence is labelled on this page">
+    <span>How to read this page:</span>
+    <span class="st st-obs">Observed evidence</span>
+    <span class="st st-stk">Stakeholder input</span>
+    <span class="st st-hyp">Hypothesis</span>
+    <span class="st st-pro">Proposed</span>
+    <span class="st st-imp">Implemented</span>
+    <span class="st st-fut">Future validation</span>
+  </div>
+</section>
+
+<div class="layout">
+  <aside class="toc" aria-label="On this page">
+    <span class="mono toc-title">On this page</span>
+    <span class="read" data-read-time>7 min read</span>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#challenge">The challenge</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+      <li><a href="#ecosystem">User ecosystem</a></li>
+      <li><a href="#journeys">Journey evaluation</a></li>
+      <li><a href="#findings">Findings</a></li>
+      <li><a href="#synthesis">Synthesis</a></li>
+      <li><a href="#decision">Product decision</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#accessibility">Accessibility</a></li>
+      <li><a href="#ai">AI-assisted research</a></li>
+      <li><a href="#outcomes">Outcomes</a></li>
+      <li><a href="#validation">Validation roadmap</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ol>
+  </aside>
+
+  <article class="article" data-article>
+
+    <!-- 02 · At a glance -->
+    <section class="sec" id="overview" aria-labelledby="h-overview">
+      <div class="sec-head">
+        <span class="mono kick">01 · Research at a glance</span>
+        <h2 id="h-overview">Four connected workstreams</h2>
+      </div>
+      <p>AllPlay already offers a large body of evidence-based strategies for including children with disability and developmental differences in play and learning. My work looked at how those resources reach the adults who need them, and what gets in the way of using them. The research ran across four connected workstreams.</p>
+      <ol class="list">
+        <li><span class="n mono">01</span><span><b>Website ecosystem and capability audit.</b> What exists across AllPlay's public websites and documents, how it is organised, and where it overlaps.</span></li>
+        <li><span class="n mono">02</span><span><b>AllPlay Connected product discovery.</b> How a connected experience could help families and educators move from finding a strategy to using it.</span></li>
+        <li><span class="n mono">03</span><span><b>Early Childhood Hub e-learning.</b> An accessible learning experience delivered within Canvas LMS and H5P.</span></li>
+        <li><span class="n mono">04</span><span><b>Inclusive visual and interaction design.</b> Representation, colour and interaction patterns that work for everyone.</span></li>
+      </ol>
+    </section>
+
+    <!-- 03 · Challenge -->
+    <section class="sec" id="challenge" aria-labelledby="h-challenge">
+      <div class="sec-head">
+        <span class="mono kick">02 · The challenge</span>
+        <h2 id="h-challenge">Good evidence, scattered across too many places</h2>
+      </div>
+      <p>The strategies existed, but they were spread across several websites, downloadable documents and audience-specific experiences. I wanted to understand the gap between <em>accessing</em> information and <em>applying</em> it in an everyday moment, such as a parent preparing a child for a new activity this weekend.</p>
+      <blockquote class="question">
+        <p>How might we help families, educators and coaches discover and apply appropriate inclusion strategies, while reducing unnecessary complexity and protecting sensitive information?</p>
+        <footer class="mono">Primary research question</footer>
+      </blockquote>
+      <div class="grid g3">
+        <div class="item"><span class="mono n">Area 01</span><h3>Discoverability &amp; information architecture</h3><p>Can people find the right strategy, in their own words, without knowing how the content is organised?</p></div>
+        <div class="item"><span class="mono n">Area 02</span><h3>Practical application &amp; cognitive effort</h3><p>Once found, how much work does it take to turn a strategy into something usable?</p></div>
+        <div class="item"><span class="mono n">Area 03</span><h3>Accessibility, privacy &amp; trust</h3><p>Does the experience work for everyone, and does it handle sensitive information about children responsibly?</p></div>
+      </div>
+    </section>
+
+    <!-- 04 · Methodology -->
+    <section class="sec" id="methodology" aria-labelledby="h-method">
+      <div class="sec-head">
+        <span class="mono kick">03 · Research methodology</span>
+        <h2 id="h-method">Choosing a method for each question</h2>
+      </div>
+      <p>I combined desk research, expert evaluation and stakeholder input. Each method answered a specific part of the question, and together they moved from understanding the domain, to evaluating what exists, to deciding what to explore next.</p>
+      <ol class="flow" aria-label="Research process in three phases">
+        <li>
+          <span class="phase mono"><span>Phase 1</span><span aria-hidden="true">→</span></span>
+          <h3>Understand</h3>
+          <ul>
+            <li><b>Desk &amp; secondary research</b>To learn the inclusion domain, the existing resources and the evidence behind them.</li>
+            <li><b>Stakeholder engagement</b>Calls and email to understand programme requirements, expectations and operational constraints.</li>
+            <li><b>Document &amp; technical analysis</b>Storyboards, specifications and Canvas LMS / H5P constraints, so recommendations stayed buildable.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="phase mono"><span>Phase 2</span><span aria-hidden="true">→</span></span>
+          <h3>Evaluate</h3>
+          <ul>
+            <li><b>Expert &amp; heuristic evaluation</b>To assess usability, consistency, navigation, accessibility and information hierarchy.</li>
+            <li><b>Task-based journey analysis</b>Walking through representative parent, educator and coach tasks end to end.</li>
+            <li><b>User-feedback analysis</b>Reviewing feedback received through project channels and tracing it to changes where records exist.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="phase mono"><span>Phase 3</span><span aria-hidden="true">✓</span></span>
+          <h3>Decide</h3>
+          <ul>
+            <li><b>Concept evaluation</b>Comparing alternative product approaches on user value, privacy implications and implementation feasibility.</li>
+          </ul>
+        </li>
+      </ol>
+      <details class="more">
+        <summary>Limitations of an expert-led walkthrough</summary>
+        <div class="in">
+          <p>Expert walkthroughs surface likely problems quickly and cheaply, but they reflect an evaluator's assumptions, not the lived experience of a busy parent, a stretched educator or a child with specific needs. They can miss issues that only appear with real people, and can overstate issues that real users quietly work around.</p>
+          <p>For that reason I treat walkthrough findings on this page as strong, evidence-based hypotheses. Testing them with participants is part of the <a href="#validation">validation roadmap</a>.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 05 · Ecosystem -->
+    <section class="sec" id="ecosystem" aria-labelledby="h-eco">
+      <div class="sec-head">
+        <span class="mono kick">04 · Understanding the user ecosystem</span>
+        <div class="row"><h2 id="h-eco">Supporting a child means supporting the adults around them</h2></div>
+      </div>
+      <p>Children are the people this work is ultimately for, but they are rarely the ones using the website. Support reaches them through a network of adults and settings, each with different knowledge, time and responsibilities.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-03-user-ecosystem-map.jpg" data-title="User ecosystem map" aria-label="Enlarge image: User ecosystem map">
+          <img src="./images/allplay/allplay-03-user-ecosystem-map-960.jpg" srcset="./images/allplay/allplay-03-user-ecosystem-map-960.jpg 960w, ./images/allplay/allplay-03-user-ecosystem-map.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Ecosystem map with the child at the centre. Parents and carers prepare a child for change and avoid re-telling their story; teachers and educators find practical strategies for learning and transitions; coaches and dance teachers adapt activities for participation; health professionals share recommendations safely; centres and schools build an inclusive culture." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>User ecosystem.</b> The child sits at the centre; each group around them needs different information at different moments.</figcaption>
+      </figure>
+      <p class="note"><span class="st st-hyp">Hypothesis</span> Audience needs here are informed by documentation, the audit and stakeholder context. They have not yet been validated through interviews.</p>
+    </section>
+
+    <!-- 06 · Journeys -->
+    <section class="sec" id="journeys" aria-labelledby="h-journeys">
+      <div class="sec-head">
+        <span class="mono kick">05 · Evaluating the existing experience</span>
+        <h2 id="h-journeys">Three everyday tasks, walked end to end</h2>
+      </div>
+      <p>I chose three representative scenarios, each a realistic moment where someone needs a strategy quickly, and followed them through the existing resources.</p>
+      <div class="grid g3">
+        <div class="item"><span class="mono n">Parent</span><h3>Preparing a child for a new activity</h3></div>
+        <div class="item"><span class="mono n">Educator</span><h3>Supporting classroom transitions</h3></div>
+        <div class="item"><span class="mono n">Coach</span><h3>Adapting an activity for inclusive participation</h3></div>
+      </div>
+      <div class="stat-line"><b>4–7 steps</b><span>of navigation across 2–3 websites to reach a relevant resource</span><span class="st st-obs">Observed · expert walkthrough</span></div>
+      <p>The friction came less from any single page than from the joins between them: <strong>terminology that changed</strong> from site to site, <strong>navigation that crossed platforms</strong>, and resources that users had to <strong>adapt by hand</strong> to fit their situation.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-04-parent-journey-comparison.jpg" data-title="Parent journey comparison" aria-label="Enlarge image: Parent journey comparison">
+          <img src="./images/allplay/allplay-04-parent-journey-comparison-960.jpg" srcset="./images/allplay/allplay-04-parent-journey-comparison-960.jpg 960w, ./images/allplay/allplay-04-parent-journey-comparison.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Current parent journey: home page, parents portal, Move, Dance or Footy site, search across multiple sites, read or download resources, then manually adapt and share. Pain points: fragmented across sites, hard to find the right resource, ends with reading rather than action. Proposed journey: describe situation, find strategies, prepare plan, optionally share, try, review." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Parent journey.</b> <span class="st st-obs">Current: expert walkthrough</span> <span class="st st-hyp">Proposed: design hypothesis</span> The proposed journey has not been tested; the benefits shown are expectations, not measured results.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 07 · Findings -->
+    <section class="sec" id="findings" aria-labelledby="h-findings">
+      <div class="sec-head">
+        <span class="mono kick">06 · Key research findings</span>
+        <h2 id="h-findings">From evidence to opportunity</h2>
+      </div>
+      <p>Each finding pairs what I observed with the opportunity it points to. Opportunities are directions to explore, not conclusions.</p>
+      <ol class="findings">
+        <li class="finding">
+          <span class="n" aria-hidden="true">01</span>
+          <h3>Fragmented discovery</h3>
+          <span></span>
+          <div class="ev"><span class="lbl mono">Evidence <span class="st st-obs">Observed</span></span>Five separate websites, each with its own navigation structure and terminology.</div>
+          <div class="op"><span class="lbl mono">Opportunity</span>Explore a coherent, situation-based entry point.</div>
+        </li>
+        <li class="finding">
+          <span class="n" aria-hidden="true">02</span>
+          <h3>Information findability</h3>
+          <span></span>
+          <div class="ev"><span class="lbl mono">Evidence <span class="st st-obs">Observed</span></span>A search for “transition” returned 112 results, and the relevant classroom-transition resource did not appear on the first page.</div>
+          <div class="op"><span class="lbl mono">Opportunity</span>Improve search, categorisation and contextual discovery.</div>
+        </li>
+        <li class="finding">
+          <span class="n" aria-hidden="true">03</span>
+          <h3>Knowledge-to-action gap</h3>
+          <span></span>
+          <div class="ev"><span class="lbl mono">Evidence <span class="st st-obs">Observed</span></span>Representative journeys usually ended with reading a web page or downloading a document.</div>
+          <div class="op"><span class="lbl mono">Opportunity</span>Help people turn evidence-based strategies into practical plans.</div>
+        </li>
+        <li class="finding">
+          <span class="n" aria-hidden="true">04</span>
+          <h3>Repeated information and onboarding friction</h3>
+          <span></span>
+          <div class="ev"><span class="lbl mono">Evidence <span class="st st-obs">Observed</span></span>Three overlapping “About Me” forms, including a medical summary with 212 fillable fields.</div>
+          <div class="op"><span class="lbl mono">Opportunity</span>Investigate a consistent information model and collect only what is genuinely needed.</div>
+        </li>
+        <li class="finding">
+          <span class="n" aria-hidden="true">05</span>
+          <h3>Accessibility and interaction clarity</h3>
+          <span></span>
+          <div class="ev"><span class="lbl mono">Evidence <span class="st st-obs">Observed</span></span>Non-descriptive accessible names, inconsistent navigation labels and colour-dependent feedback, found across the websites and a storyboard.</div>
+          <div class="op"><span class="lbl mono">Opportunity</span>Build accessibility into interaction behaviour, content structure and implementation.</div>
+        </li>
+      </ol>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-05-evidence-insight-mapping.jpg" data-title="Evidence to insight mapping" aria-label="Enlarge image: Evidence to insight mapping">
+          <img src="./images/allplay/allplay-05-evidence-insight-mapping-960.jpg" srcset="./images/allplay/allplay-05-evidence-insight-mapping-960.jpg 960w, ./images/allplay/allplay-05-evidence-insight-mapping.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Table mapping six pieces of evidence to an insight and a design opportunity, matching the findings listed above." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Evidence → insight.</b> A visual summary of the findings above.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 08 · Synthesis -->
+    <section class="sec" id="synthesis" aria-labelledby="h-synth">
+      <div class="sec-head">
+        <span class="mono kick">07 · Research synthesis</span>
+        <h2 id="h-synth">Four themes that shaped every recommendation</h2>
+      </div>
+      <p>I grouped the evidence into four themes. Each theme links back to specific findings, so every recommendation can be traced to something observed.</p>
+      <div class="grid g2">
+        <div class="item"><span class="mono n">Findings 01 · 02</span><h3>Findability</h3><p>People need to find help in the language of their situation, not the structure of the organisation.</p></div>
+        <div class="item"><span class="mono n">Finding 03</span><h3>Practical application</h3><p>Reading about a strategy is not the same as being ready to use it tomorrow morning.</p></div>
+        <div class="item"><span class="mono n">Findings 01 · 04</span><h3>Consistency</h3><p>Changing terms, layouts and forms add effort that has nothing to do with the child.</p></div>
+        <div class="item"><span class="mono n">Findings 04 · 05</span><h3>Trust, privacy &amp; accessibility</h3><p>Sensitive information and inaccessible patterns both erode confidence in the experience.</p></div>
+      </div>
+      <h3>Traceability example</h3>
+      <ol class="trace" aria-label="Traceability from evidence to validation status">
+        <li><span class="mono">Evidence</span>Correct-answer feedback in a storyboard relied on colour alone.</li>
+        <li><span class="mono">Theme</span>Trust, privacy &amp; accessibility</li>
+        <li><span class="mono">Insight</span>Learners who can't distinguish the colours get no clear feedback.</li>
+        <li><span class="mono">Recommendation</span>Pair colour with an icon and a text label.</li>
+        <li><span class="mono">Design direction</span>Feedback states use colour, icon and text together.</li>
+        <li><span class="mono">Status</span><span><span class="st st-fut">Recommended · awaiting user validation</span></span></li>
+      </ol>
+      <p class="note"><span class="st st-stk">Stakeholder input</span> Client calls and email correspondence shaped scope, requirements and constraints throughout.</p>
+      <p class="evid"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><b>Original feedback not shown.</b> Client emails, meeting notes and user feedback are confidential, so I summarise themes rather than quote them.</span></p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-06-feedback-synthesis.jpg" data-title="Synthesis board" aria-label="Enlarge image: Synthesis board">
+          <img src="./images/allplay/allplay-06-feedback-synthesis-960.jpg" srcset="./images/allplay/allplay-06-feedback-synthesis-960.jpg 960w, ./images/allplay/allplay-06-feedback-synthesis.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Synthesis board with four themes: findability, practicality, consistency, and trust, privacy and accessibility, each with two or three summary notes." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Synthesis board.</b> A retrospective illustration of audit-derived themes. The notes are not participant quotations or verified stakeholder feedback.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 09 · Decision -->
+    <section class="sec" id="decision" aria-labelledby="h-decision">
+      <div class="sec-head">
+        <span class="mono kick">08 · Product decision &amp; prioritisation</span>
+        <div class="row"><h2 id="h-decision">Designing around the situation someone is in</h2><span class="st st-pro">Research-informed recommendation</span></div>
+      </div>
+      <p>For AllPlay Connected, I compared two ways to deliver relevant strategies. Both had real merit; the question was which to explore first, given what we still didn't know.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Comparing two product approaches</caption>
+          <thead><tr><th scope="col">Consideration</th><th scope="col">A · Need-based strategy matching</th><th scope="col">B · Profile-first personalisation</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">User value</th><td class="pos">Potential immediate value</td><td>Potential long-term personalisation</td></tr>
+            <tr><th scope="row">Onboarding</th><td class="pos">Reduced requirements</td><td class="neg">Greater requirements</td></tr>
+            <tr><th scope="row">Sensitive data</th><td class="pos">No stored child profile</td><td class="neg">Sensitive child information stored</td></tr>
+            <tr><th scope="row">Privacy &amp; governance</th><td class="pos">Lower privacy risk</td><td class="neg">Additional consent, security and retention requirements</td></tr>
+            <tr><th scope="row">Engineering</th><td class="pos">Lower complexity</td><td class="neg">Greater implementation complexity</td></tr>
+            <tr><th scope="row">Research value</th><td class="pos">Lets us validate the strategy taxonomy early</td><td>Depends on the taxonomy already working</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <span class="mono kick">My recommendation</span>
+        <p>Explore strategy matching first. It can deliver value from the first visit, avoids storing sensitive information about children, and tests the riskiest assumption, whether the strategy taxonomy makes sense to real people, before investing in personalisation. Profile-based personalisation stays on the table as a longer-term opportunity once that foundation is proven.</p>
+      </div>
+    </section>
+
+    <!-- 10 · Experience -->
+    <section class="sec" id="experience" aria-labelledby="h-exp">
+      <div class="sec-head">
+        <span class="mono kick">09 · Translating research into experience</span>
+        <div class="row"><h2 id="h-exp">A parent-first journey</h2><span class="st st-pro">Proposed</span></div>
+      </div>
+      <p>The research pointed towards a journey that starts with what is happening in a family's life, and ends with something they can actually try.</p>
+      <ol class="steps" aria-label="Proposed parent journey">
+        <li>Describe a situation</li>
+        <li>Find relevant strategies</li>
+        <li>Prepare a plan</li>
+        <li class="opt">Share, if they choose</li>
+        <li>Try it</li>
+        <li>Review</li>
+      </ol>
+      <p>These principles guided the Figma exploration:</p>
+      <div class="grid g3">
+        <div class="item"><h3>Situation-based discovery</h3><p>Entry points framed around everyday moments, not content categories.</p></div>
+        <div class="item"><h3>Progressive disclosure</h3><p>The essentials first; the detail and evidence one step away.</p></div>
+        <div class="item"><h3>Actionable support</h3><p>Strategies become a short plan rather than another document to read.</p></div>
+        <div class="item"><h3>Family-controlled sharing</h3><p>Families decide what to share, with whom, and when.</p></div>
+        <div class="item"><h3>Strengths-based language</h3><p>Words that describe what a child can do, not only what is difficult.</p></div>
+        <div class="item"><h3>Responsible AI assistance</h3><p>Helpful suggestions, clearly labelled, never a substitute for the evidence base.</p></div>
+      </div>
+      <p class="evid"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><b>Design files not shown.</b> The Figma exploration belongs to the client and is shared only with their consent. I can talk through the design rationale on request.</span></p>
+    </section>
+
+    <!-- 11 · Accessibility -->
+    <section class="sec" id="accessibility" aria-labelledby="h-a11y">
+      <div class="sec-head">
+        <span class="mono kick">10 · Accessibility &amp; inclusive engineering</span>
+        <h2 id="h-a11y">Accessibility from the first audit onwards</h2>
+      </div>
+      <p>For the Early Childhood Hub, I worked on the e-learning experience delivered through Canvas LMS and H5P. Because the content lives inside an existing platform, every design decision had to work within what its components support, so I treated technical feasibility as a design input from the start.</p>
+      <div class="grid g3">
+        <div class="item"><h3>Lower cognitive load</h3><p>One idea per screen, plain language and predictable layouts.</p></div>
+        <div class="item"><h3>Feedback beyond colour</h3><p>Every state communicated with text and iconography as well as colour.</p></div>
+        <div class="item"><h3>Inclusive representation</h3><p>Characters and imagery that reflect the children and families using the service.</p></div>
+        <div class="item"><h3>Clear progression</h3><p>Learners can always tell where they are and what completion means.</p></div>
+        <div class="item"><h3>Consistent components</h3><p>The same patterns behave the same way across modules.</p></div>
+        <div class="item"><h3>Buildable by design</h3><p>Recommendations matched to what Canvas and H5P can reliably deliver.</p></div>
+      </div>
+      <div class="callout">
+        <span class="mono kick">Example · colour-dependent feedback</span>
+        <p>While reviewing a storyboard, I found that correct answers were signalled by colour alone. Learners with colour vision deficiency, or anyone on a low-contrast screen, would miss the feedback entirely. I recommended pairing colour with an icon and a short text label, so the message comes through in more than one way.</p>
+      </div>
+      <p class="evid"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><b>Production screens not shown.</b> Canvas LMS and H5P course content is client property. The illustration below reconstructs the patterns, not the actual screens.</span></p>
+      <p class="note">WCAG 2.2 AA was the design target. The experience has not been independently audited, so I don't claim formal conformance.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-08-accessibility-inclusive-design.jpg" data-title="Accessibility and inclusive design" aria-label="Enlarge image: Accessibility and inclusive design">
+          <img src="./images/allplay/allplay-08-accessibility-inclusive-design-960.jpg" srcset="./images/allplay/allplay-08-accessibility-inclusive-design-960.jpg 960w, ./images/allplay/allplay-08-accessibility-inclusive-design.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Four design principles: reduce cognitive load, clear feedback beyond colour, inclusive representation, and consistency across Canvas and H5P. Examples show an answer option marked with a tick icon as well as colour, diverse characters including a child using a wheelchair, a calm low-clutter background, and a clear progress indicator." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Inclusive design.</b> The patterns described above.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 12 · AI -->
+    <section class="sec" id="ai" aria-labelledby="h-ai">
+      <div class="sec-head">
+        <span class="mono kick">11 · AI-augmented, human-led research</span>
+        <h2 id="h-ai">How I used AI in the analysis</h2>
+      </div>
+      <p>I use Claude and ChatGPT as research and design support: to organise documentation, explore research questions, suggest candidate themes, structure findings, compare alternatives, challenge my assumptions, draft recommendations and support prototype development. Interpretation, verification and decisions stay with me.</p>
+      <div class="grid g2">
+        <div>
+          <h3 style="margin-bottom:12px">Where AI helps</h3>
+          <ul class="chips"><li>Organising documents</li><li>Exploring questions</li><li>Candidate themes</li><li>Structuring findings</li><li>Comparing options</li><li>Challenging assumptions</li><li>Drafting recommendations</li><li>Prototype support</li></ul>
+        </div>
+        <div>
+          <h3 style="margin-bottom:12px">Governance I follow</h3>
+          <ol class="list" style="max-width:none">
+            <li><span class="n mono">01</span><span>Check every AI output against the original evidence.</span></li>
+            <li><span class="n mono">02</span><span>Keep observations separate from AI-generated interpretation.</span></li>
+            <li><span class="n mono">03</span><span>Protect confidential information and participant privacy.</span></li>
+            <li><span class="n mono">04</span><span>Never submit sensitive child data to unauthorised services.</span></li>
+            <li><span class="n mono">05</span><span>Never treat AI-generated findings as participant validation.</span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="evid"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><b>AI working sessions not shown.</b> They contained confidential project material, so I describe the approach rather than publish transcripts.</span></p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-09-ai-research-workflow.jpg" data-title="AI-assisted research workflow" aria-label="Enlarge image: AI-assisted research workflow">
+          <img src="./images/allplay/allplay-09-ai-research-workflow-960.jpg" srcset="./images/allplay/allplay-09-ai-research-workflow-960.jpg 960w, ./images/allplay/allplay-09-ai-research-workflow.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Six-step workflow: collect evidence, organise findings, cluster themes, frame opportunities, generate draft recommendations, then human review and product decisions. Guardrails: human judgement stays central, check outputs against original evidence, do not treat AI output as user validation, protect participant privacy and sensitive child data." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>My proposed research framework.</b> How AI support and human review fit together.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 13 · Outcomes -->
+    <section class="sec" id="outcomes" aria-labelledby="h-out">
+      <div class="sec-head">
+        <span class="mono kick">12 · Research outcomes</span>
+        <h2 id="h-out">What the research delivered</h2>
+      </div>
+      <p>I've separated what was completed, what was proposed and what was implemented, so it is clear where each piece of work stands.</p>
+      <div class="outcomes">
+        <div>
+          <span class="st st-obs">Completed research</span>
+          <ul>
+            <li>Existing ecosystem evaluation</li>
+            <li>Task-based journey analysis</li>
+            <li>Usability and accessibility risks identified</li>
+            <li>Prioritised product opportunities</li>
+            <li>Comparative concept evaluation</li>
+          </ul>
+        </div>
+        <div>
+          <span class="st st-pro">Proposed</span>
+          <ul>
+            <li>Parent-first experience</li>
+            <li>Figma design exploration</li>
+            <li>Technical feasibility recommendations</li>
+          </ul>
+        </div>
+        <div>
+          <span class="st st-imp">Implemented</span>
+          <ul>
+            <li>Feedback-informed improvements to the Early Childhood Hub learning experience</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 · Validation -->
+    <section class="sec" id="validation" aria-labelledby="h-val">
+      <div class="sec-head">
+        <span class="mono kick">13 · Validation roadmap</span>
+        <div class="row"><h2 id="h-val">What we still need to learn, and how</h2><span class="st st-fut">All activities proposed</span></div>
+      </div>
+      <p>The next phase moves from expert evaluation to research with the people involved. Formal participant research with parents, educators and children has not yet taken place.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Proposed research activities</caption>
+          <thead><tr><th scope="col">Activity</th><th scope="col">Proposed participants</th><th scope="col">What it should tell us</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Parent interviews</th><td>6–8 parents</td><td>How parents prepare a child, re-tell their story and decide what to disclose</td></tr>
+            <tr><th scope="row">Moderated prototype testing</th><td>5 parents</td><td>Whether the parent-first journey works in practice</td></tr>
+            <tr><th scope="row">Card sorting or tree testing</th><td>15–20 participants</td><td>Whether the strategy taxonomy matches how people think</td></tr>
+            <tr><th scope="row">Teacher &amp; coach concept testing</th><td>To be defined</td><td>How useful the strategy summaries are in classrooms and activities</td></tr>
+            <tr><th scope="row">Consent &amp; trust probe</th><td>To be defined</td><td>Sharing preferences: what families are comfortable sharing, and with whom</td></tr>
+            <tr><th scope="row">Accessibility checks with users</th><td>Relevant users, including people with low literacy and EAL needs</td><td>Barriers for people using assistive technology, plain-language and English as an additional language needs</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="more">
+        <summary>Proposed measures</summary>
+        <div class="in">
+          <ul class="chips"><li>Task completion</li><li>Comprehension</li><li>Completion time</li><li>Points of confusion</li><li>Confidence</li><li>Accessibility barriers</li><li>Willingness to share information</li></ul>
+        </div>
+      </details>
+      <p class="note">Recruitment, informed consent, data management and any research involving children must follow the appropriate organisational ethics process.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/allplay/allplay-10-validation-roadmap.jpg" data-title="Validation roadmap" aria-label="Enlarge image: Validation roadmap">
+          <img src="./images/allplay/allplay-10-validation-roadmap-960.jpg" srcset="./images/allplay/allplay-10-validation-roadmap-960.jpg 960w, ./images/allplay/allplay-10-validation-roadmap.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" width="1672" height="941" alt="Six proposed steps: parent interviews, prototype usability testing, card sort or tree test, teacher and coach concept testing, consent and trust probe, and accessibility checks with users." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Validation roadmap.</b> All activities shown are proposed.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 15 · Reflection -->
+    <section class="sec reflect" id="reflection" aria-labelledby="h-ref">
+      <span class="mono kick">14 · Reflection</span>
+      <h2 id="h-ref">Knowing what to leave out</h2>
+      <p class="big">Meaningful UX research doesn't always lead to a more complex product. Sometimes the most valuable outcome is knowing what to simplify, postpone or avoid.</p>
+      <p>By combining research, inclusive design and engineering knowledge, I explored opportunities that balanced user needs, accessibility, privacy and technical feasibility.</p>
+      <p>On this project, the accessibility audit shaped the research questions from the start, instead of arriving as a check at the end.</p>
+    </section>
+
+  </article>
+</div>
+
+<nav class="pager" aria-label="More research and case studies">
+  <div class="pager-in">
+    <a href="./aptitude-hr.html"><span class="mono">← Previous · 01 Research</span><span class="t">Aptitude HR</span><small>Understanding human trust in AI-powered recruitment</small></a>
+    <a href="./tender-assist.html"><span class="mono">Next · 03 Case study →</span><span class="t">Tender Assist</span><small>From complexity to clarity</small></a>
+  </div>
+</nav>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Kalpani Nimeshika</span>
+  <span><a href="../index.html#research">All research</a> · <a href="../index.html#contact">Get in touch</a></span>
+</footer>
+
+<dialog class="lb" aria-label="Enlarged image">
+  <div class="lb-bar"><span data-lb-caption></span><button type="button" data-lb-close aria-label="Close enlarged image">✕</button></div>
+  <img alt="">
+</dialog>
+
+<script src="./research.js"></script>
+</body>
+</html>

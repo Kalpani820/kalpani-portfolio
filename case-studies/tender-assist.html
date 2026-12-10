@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tender Assist: From complexity to clarity | UX engineering case study by Kalpani Nimeshika</title>
+<meta name="description" content="A UX engineering case study: designing and building a more manageable tendering experience, from evaluating opportunities to preparing evidence-backed responses and managing awarded contracts.">
+<meta name="author" content="Kalpani Nimeshika">
+<!-- Remove noindex once publication is confirmed with the client. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tender Assist: From complexity to clarity">
+<meta property="og:description" content="Research-informed product design and frontend engineering for an AI-assisted tender management platform.">
+<meta property="og:image" content="https://kalpani820.github.io/kalpani-portfolio/case-studies/images/tender/tender-01-project-cover.jpg">
+<meta property="og:image:alt" content="Tender Assist case study cover illustration">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kalpani820.github.io/kalpani-portfolio/case-studies/tender-assist.html">
+<meta property="og:url" content="https://kalpani820.github.io/kalpani-portfolio/case-studies/tender-assist.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./research.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"From complexity to clarity","about":"UX engineering case study for Tender Assist","author":{"@type":"Person","name":"Kalpani Nimeshika","jobTitle":"Senior UI/UX Engineer"},"datePublished":"2026","inLanguage":"en-GB","keywords":"UX engineering, product discovery, human-AI interaction, interaction design, design systems, frontend engineering, procurement, B2B SaaS"}</script>
+</head>
+<body class="t-tender">
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="bar">
+  <a class="logo" href="../index.html#top" aria-label="Kalpani Nimeshika, home">Kalpani<em>N.</em></a>
+  <nav aria-label="Primary">
+    <a class="hide-sm" href="../index.html#work">Work</a>
+    <a class="hide-sm" href="../index.html#research">Research</a>
+    <a href="../index.html#cases">Case studies</a>
+    <a class="cta" href="../index.html#contact">Contact</a>
+  </nav>
+  <span class="progress" data-progress aria-hidden="true"></span>
+</header>
+
+<main id="content">
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="title">
+  <div class="hero-panel split">
+    <div class="hero-text">
+      <span class="client">
+        <span class="client-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+        <span><b>Tender Assist</b><small>Procurement · B2B SaaS</small></span>
+      </span>
+      <span class="mono eyebrow">Selected UX engineering / 2026</span>
+      <h1 id="title">From complexity to clarity</h1>
+      <p class="lede">Designing and engineering a more manageable tendering experience, from evaluating opportunities to preparing evidence-backed responses and managing awarded contracts.</p>
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Senior UI/UX Engineer</dd></div>
+        <div><dt>Responsibility</dt><dd>UI/UX and frontend leadership within my scope</dd></div>
+        <div><dt>Industry · Market</dt><dd>Procurement / B2B SaaS · Australia</dd></div>
+        <div><dt>Period</dt><dd>April–October 2026</dd></div>
+        <div><dt>Scope</dt><dd>Discovery, experience design, frontend implementation</dd></div>
+        <div><dt>Website</dt><dd><a href="https://www.tenderassist.ai/" target="_blank" rel="noopener">tenderassist.ai<span class="sr-only"> (opens in a new tab)</span> ↗</a></dd></div>
+      </dl>
+    </div>
+    <figure class="fig hero-figure">
+      <button class="fig-media" type="button" style="aspect-ratio:932/656" data-full="./images/tender/tender-01-project-cover.jpg" data-title="Tender Assist project cover" aria-label="Enlarge image: Tender Assist project cover">
+        <img src="./images/tender/tender-01-project-cover-visual-560.jpg" srcset="./images/tender/tender-01-project-cover-visual-560.jpg 560w, ./images/tender/tender-01-project-cover-visual.jpg 932w" sizes="(min-width:900px) 460px, 100vw" alt="Reconstructed tender workspace: a lifecycle tracker from Discover through Decide, Draft and Submit to Manage, a proposal draft with an attached evidence item, a fictional 92% fit score and a compliance checklist" loading="eager" fetchpriority="high" decoding="async">
+        <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+      </button>
+      <figcaption>Reconstructed tender workspace.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scope" aria-label="Competencies and confidentiality">
+  <ul class="chips" aria-label="Core competencies">
+    <li>Product discovery</li><li>UX research</li><li>Human–AI interaction</li><li>Interaction design</li><li>Design systems</li><li>Frontend engineering</li>
+  </ul>
+  <aside class="notice" role="note" aria-labelledby="conf-title">
+    <span class="notice-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+    <div>
+      <h2 id="conf-title">A note on confidentiality</h2>
+      <p><em>This case study focuses on my research, design and engineering contributions. Proprietary information has been withheld, and supporting product illustrations have been reconstructed for portfolio presentation.</em> Any scores shown in illustrations or prototypes are fictional examples.</p>
+    </div>
+  </aside>
+</section>
+
+<div class="layout">
+  <aside class="toc" aria-label="On this page">
+    <span class="mono toc-title">On this page</span>
+    <span class="read" data-read-time>8 min read</span>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#research">Research &amp; discovery</a></li>
+      <li><a href="#product">Product experience</a></li>
+      <li><a href="#human-ai">Human-centred AI</a></li>
+      <li><a href="#decisions">Design decisions</a></li>
+      <li><a href="#engineering">Systems &amp; engineering</a></li>
+      <li><a href="#outcomes">Outcomes &amp; evaluation</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ol>
+  </aside>
+
+  <article class="article" data-article>
+
+    <!-- 1 · Overview -->
+    <section class="sec" id="overview" aria-labelledby="h-overview">
+      <div class="sec-head">
+        <span class="mono kick">01 · Overview</span>
+        <h2 id="h-overview">The complexity starts long before the writing does</h2>
+      </div>
+      <p>Preparing a government tender involves much more than drafting a response. Businesses need to understand the requirements, decide whether an opportunity is worth pursuing, gather supporting evidence, coordinate contributors and make sure nothing important is missed before submission. For smaller businesses without a dedicated tender team, doing that across documents, spreadsheets and disconnected tools is hard work.</p>
+      <p>Tender Assist brings these activities into one connected experience. My involvement covered product discovery, UI/UX design, reusable interaction patterns, frontend development and how the product was communicated to prospective customers.</p>
+      <p>The most interesting part was finding the right balance between AI assistance and human responsibility: giving people meaningful support without taking away control over consequential business decisions.</p>
+
+      <div class="sub">
+        <h3 class="hd">Writing faster doesn't solve the bigger problem</h3>
+        <p>Through discovery and product evaluation, I looked at where the tendering experience became hard to manage: choosing the right opportunities, finding relevant evidence, keeping requirements visible, and carrying the work through to awarded contracts. Together they suggested the product needed to support the whole tendering lifecycle, not just document generation.</p>
+        <figure class="fig">
+          <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/tender/tender-02-problem-overview.jpg" data-title="Problem overview" aria-label="Enlarge image: Problem overview">
+            <img src="./images/tender/tender-02-problem-overview-960.jpg" srcset="./images/tender/tender-02-problem-overview-960.jpg 960w, ./images/tender/tender-02-problem-overview.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="The problem: four pain points (wrong bids on poor-fit opportunities, evidence scattered across files, compliance risk from one missed requirement, and no continuity once work is awarded) lead into one workspace with a lifecycle tracker, a tender overview, a fictional 92% fit score and a readiness checklist." loading="lazy" decoding="async">
+            <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+          </button>
+          <figcaption>Where tendering gets hard.</figcaption>
+        </figure>
+        <blockquote class="question">
+          <p>How might we help businesses navigate complex tender requirements, make informed decisions and prepare credible responses, without adding more complexity?</p>
+          <footer class="mono">Research question</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 2 · Research & discovery -->
+    <section class="sec" id="research" aria-labelledby="h-research">
+      <div class="sec-head">
+        <span class="mono kick">02 · Research &amp; discovery</span>
+        <h2 id="h-research">Understanding how people work before deciding what to build</h2>
+      </div>
+      <p>My research combined professional conversations, user feedback, product evaluation and behavioural analytics. It was collaborative and iterative: new information kept shaping decisions as the product developed.</p>
+      <ol class="editorial" aria-label="Research methods">
+        <li><h3><span>Conversations</span>Tender writer discussions</h3><p>Talking with people involved in tender preparation showed me the practical work behind a submission: gathering information, preparing responses and reviewing them.</p></li>
+        <li><h3><span>Feedback</span>User feedback</h3><p>Feedback received during development informed design refinements and gave context for evaluating existing interactions.</p></li>
+        <li><h3><span>Analytics</span>Google Analytics</h3><p>Website analytics helped me understand engagement and acquisition behaviour, alongside the other research.</p></li>
+        <li><h3><span>Market</span>Competitive and market research</h3><p>Alternative products and procurement workflows showed existing patterns, customer expectations and room to differentiate.</p></li>
+        <li><h3><span>Product</span>Product and technical evaluation</h3><p>I reviewed interface behaviour, workflow dependencies, information structures and implementation constraints before recommending changes.</p></li>
+      </ol>
+      <p class="note">Claude and ChatGPT supported parts of my research exploration, document analysis and design reasoning. Participant details, quotations and analytics figures are confidential and not shown.</p>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/tender/tender-03-research-discovery.jpg" data-title="Research and discovery" aria-label="Enlarge image: Research and discovery">
+          <img src="./images/tender/tender-03-research-discovery-960.jpg" srcset="./images/tender/tender-03-research-discovery-960.jpg 960w, ./images/tender/tender-03-research-discovery.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Research and discovery inputs: tender writer discussions, user feedback, Google Analytics behaviour trends, and product and market evaluation, feeding an Understand, Evaluate, Prioritise, Design process. Includes a stock-style photo of two people in conversation and a generic analytics dashboard." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Research inputs.</b> The people pictured are not research participants, and the charts are decorative.</figcaption>
+      </figure>
+
+      <div class="sub">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><h3 class="hd">Many people contribute to one tender</h3><span class="st st-hyp">Research-informed</span></div>
+        <p>Rather than designing around one generic user, I looked at how these responsibilities connect through the workflow. The groups below reflect my understanding of the audience, not formally validated personas.</p>
+        <div class="table-wrap">
+          <table class="stack">
+            <caption>Who contributes to a tender</caption>
+            <thead><tr><th scope="col">User group</th><th scope="col">Primary need</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Business owners</th><td data-l="Primary need">Understand whether an opportunity is worth pursuing</td></tr>
+              <tr><th scope="row">Tender writers</th><td data-l="Primary need">Prepare accurate, relevant and well-structured responses</td></tr>
+              <tr><th scope="row">Subject-matter experts</th><td data-l="Primary need">Provide reliable supporting information</td></tr>
+              <tr><th scope="row">Reviewers</th><td data-l="Primary need">Find gaps and check response quality</td></tr>
+              <tr><th scope="row">Operations teams</th><td data-l="Primary need">Understand commitments once a contract is awarded</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3 class="hd">From research to design priorities</h3>
+        <p>Discovery pointed to four experience priorities. They connect the practical work of preparing a tender with how the product is organised; they are considerations, not statistically validated findings.</p>
+        <div class="table-wrap">
+          <table class="stack">
+            <caption>Research consideration → design direction</caption>
+            <thead><tr><th scope="col">Research consideration</th><th scope="col">Design direction</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Businesses need to evaluate opportunities before committing resources</th><td data-l="Design direction">Make suitability assessments understandable and reviewable</td></tr>
+              <tr><th scope="row">Company knowledge is central to preparing responses</th><td data-l="Design direction">Make supporting information easier to organise and reuse</td></tr>
+              <tr><th scope="row">Complex submissions involve many requirements</th><td data-l="Design direction">Surface readiness, outstanding items and review needs</td></tr>
+              <tr><th scope="row">AI-generated content needs professional judgement</th><td data-l="Design direction">Keep editing, refinement and human approval in the user's hands</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · Product experience -->
+    <section class="sec" id="product" aria-labelledby="h-product">
+      <div class="sec-head">
+        <span class="mono kick">03 · Product experience</span>
+        <h2 id="h-product">Connecting the whole tendering lifecycle</h2>
+      </div>
+      <p>I organised the experience around five stages. Seeing it this way made the relationship between each feature and the work people needed to get done much clearer.</p>
+      <ol class="cycle" aria-label="Tendering lifecycle">
+        <li><b>Discover</b><span>Find relevant tender opportunities.</span></li>
+        <li><b>Decide</b><span>Evaluate suitability, requirements and capability fit.</span></li>
+        <li><b>Draft</b><span>Prepare responses using existing business knowledge.</span></li>
+        <li><b>Submit</b><span>Review outstanding requirements and prepare the package.</span></li>
+        <li><b>Manage</b><span>Keep sight of awarded contracts and delivery obligations.</span></li>
+      </ol>
+    </section>
+
+    <!-- 4 · Human-centred AI -->
+    <section class="sec" id="human-ai" aria-labelledby="h-hai">
+      <div class="sec-head">
+        <span class="mono kick">04 · Human-centred AI</span>
+        <h2 id="h-hai">A recommendation is only useful if people can understand it</h2>
+      </div>
+      <p>An AI system can produce a recommendation or a draft, but the business is still responsible for whether it's accurate, relevant and appropriate. Four principles guided how I approached AI-related interactions and complex information.</p>
+      <div class="grid g2">
+        <div class="item"><span class="mono n">Principle 01</span><h3>Visible reasoning</h3><p>Give meaningful context around suitability assessments instead of relying on a number alone.</p></div>
+        <div class="item"><span class="mono n">Principle 02</span><h3>Evidence-grounded drafting</h3><p>Help people connect generated responses with the company information and evidence behind them.</p></div>
+        <div class="item"><span class="mono n">Principle 03</span><h3>Explicit review</h3><p>Make outstanding information and anything needing manual attention easy to understand.</p></div>
+        <div class="item"><span class="mono n">Principle 04</span><h3>User control</h3><p>Let people refine, review and decide without giving up ownership of their work.</p></div>
+      </div>
+      <figure class="fig">
+        <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/tender/tender-04-human-centred-ai.jpg" data-title="Human-centred AI" aria-label="Enlarge image: Human-centred AI">
+          <img src="./images/tender/tender-04-human-centred-ai-960.jpg" srcset="./images/tender/tender-04-human-centred-ai-960.jpg 960w, ./images/tender/tender-04-human-centred-ai.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Human-centred AI: an Assess, Draft, Review, Decide tracker above a fictional 92% fit score with its reasoning (meets key requirements, aligns with scope and outcomes, supported by relevant evidence), a Why this score? control, and a draft panel with three evidence items. Four principles below: visible reasoning, grounded drafting, manual review and user control." loading="lazy" decoding="async">
+          <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+        </button>
+        <figcaption><b>Decision support and drafting.</b> A fit score is not a probability of winning a contract.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 5 · Design decisions -->
+    <section class="sec" id="decisions" aria-labelledby="h-decisions">
+      <div class="sec-head">
+        <span class="mono kick">05 · Design decisions</span>
+        <h2 id="h-decisions">Keeping the user focused on the work</h2>
+      </div>
+      <p>The drafting workspace brings together written content, supporting information, evaluation and AI-assisted refinement. My aim was to make all of that available without pulling people away from the document they were writing.</p>
+      <div>
+        <div class="decision"><span class="mono">Decision 01</span><div><h3>Bring refinement closer to the task</h3><p>Frequent refinements suit contextual controls better than asking people to remember or rewrite prompts. I explored quick actions for tone, length, content and formatting, based on recognition over recall.</p></div></div>
+        <div class="decision"><span class="mono">Decision 02</span><div><h3>Make the scope of an action clear</h3><p>People need to know what will change before they apply it. Distinguishing the current section from the whole response keeps behaviour predictable and prevents accidental edits.</p></div></div>
+        <div class="decision"><span class="mono">Decision 03</span><div><h3>Give supporting information a clear purpose</h3><p>Compliance, comments, evaluation and AI assistance serve different goals. I explored clearer hierarchy and interaction patterns so each is easy to tell apart, while the writing space stays calm.</p></div></div>
+      </div>
+
+      <div class="demo" data-demo="draft">
+        <div class="demo-head"><b>Try it: contextual refinement</b><span>Fictional content · deterministic, no AI</span></div>
+        <div class="demo-body">
+          <div class="demo-field">
+            <label for="d-s1">Section 1: Capability</label>
+            <textarea id="d-s1" rows="5"></textarea>
+          </div>
+          <div class="demo-field">
+            <label for="d-s2">Section 2: Quality assurance</label>
+            <textarea id="d-s2" rows="4"></textarea>
+          </div>
+          <div class="demo-row">
+            <div class="demo-field">
+              <span id="d-actions-label" style="font-size:14px;font-weight:600;color:var(--ink)">Quick refinement</span>
+              <div class="seg" role="group" aria-labelledby="d-actions-label">
+                <button type="button" class="btn" data-action="concise" aria-pressed="false">Concise</button>
+                <button type="button" class="btn" data-action="formal" aria-pressed="false">Formal</button>
+                <button type="button" class="btn" data-action="structured" aria-pressed="false">Structured</button>
+              </div>
+            </div>
+            <fieldset>
+              <legend>Apply to</legend>
+              <label class="radio"><input type="radio" name="d-scope" value="section" checked> Selected section</label>
+              <label class="radio"><input type="radio" name="d-scope" value="all"> Whole response</label>
+            </fieldset>
+          </div>
+          <p style="margin:0;font-size:14px;color:var(--muted)">Will change: <b data-active-label style="color:var(--ink)">Section 1: Capability</b>. Click into a section to select it.</p>
+          <div class="demo-row">
+            <button type="button" class="btn btn-primary" data-apply disabled>Apply</button>
+            <button type="button" class="btn" data-reset>Reset</button>
+          </div>
+          <p class="status-msg" data-msg role="status" aria-live="polite"></p>
+        </div>
+        <p class="demo-note">Independent prototype using simple text rules, with no AI service.</p>
+      </div>
+
+      <div class="sub">
+        <h3 class="hd">Missing information should tell people what to do next</h3>
+        <p>A response depends partly on the information behind it. An incomplete company record or a missing certificate matters beyond the library screen, so I looked at what people needed to understand about each information state. Every state is communicated in text and shape, not colour alone.</p>
+        <ol class="editorial" aria-label="Information states">
+          <li><h4><span class="badge b-ready">Ready</span></h4><p>Information is available for its intended use.</p></li>
+          <li><h4><span class="badge b-processing">Processing</span></h4><p>The system is preparing or analysing the information.</p></li>
+          <li><h4><span class="badge b-attention">Needs attention</span></h4><p>The information needs more input or a review.</p></li>
+          <li><h4><span class="badge b-missing">Missing</span></h4><p>An expected item isn't available.</p></li>
+        </ol>
+        <figure class="fig">
+          <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/tender/tender-05-evidence-readiness.jpg" data-title="Evidence readiness" aria-label="Enlarge image: Evidence readiness">
+            <img src="./images/tender/tender-05-evidence-readiness-960.jpg" srcset="./images/tender/tender-05-evidence-readiness-960.jpg 960w, ./images/tender/tender-05-evidence-readiness.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Reconstructed knowledge library with a search field and four fictional documents: Quality Management Plan (Ready), Past Performance Summary (Processing), Key Personnel – Project Lead (Needs attention) and Industry Certifications (Missing). A legend repeats the four states." loading="lazy" decoding="async">
+            <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+          </button>
+          <figcaption>Knowledge library with four information states.</figcaption>
+        </figure>
+        <div class="demo" data-demo="evidence">
+          <div class="demo-head"><b>Try it: evidence readiness</b><span>Change a status and watch the summary update</span></div>
+          <div class="demo-body">
+            <ul class="docs" data-list aria-label="Fictional evidence library"></ul>
+            <div class="summary" data-summary role="status" aria-live="polite"></div>
+          </div>
+          <p class="demo-note">Independent prototype. No files are uploaded or processed.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · Systems & engineering -->
+    <section class="sec" id="engineering" aria-labelledby="h-eng">
+      <div class="sec-head">
+        <span class="mono kick">06 · Design systems &amp; engineering</span>
+        <h2 id="h-eng">Consistency matters more as complexity grows</h2>
+      </div>
+      <p>A product with several connected workflows needs a shared interaction language. I worked on reusable patterns alongside their implementation, rather than treating the design system as a separate set of visual assets: foundations, form controls and validation, document and evidence components, status indicators, contextual actions, loading, empty and error states, and accessible behaviour.</p>
+      <div class="board" aria-label="Component examples">
+        <div>
+          <h3>Actions</h3>
+          <div class="seg"><button type="button" class="btn btn-primary">Submit response</button><button type="button" class="btn">Save draft</button><button type="button" class="btn" disabled>Export</button></div>
+          <span style="font-size:13.5px;color:var(--muted)">Primary, secondary and disabled.</span>
+        </div>
+        <div>
+          <h3>Document status</h3>
+          <div class="seg"><span class="badge b-ready">Ready</span><span class="badge b-processing">Processing</span><span class="badge b-attention">Needs attention</span><span class="badge b-missing">Missing</span></div>
+          <span style="font-size:13.5px;color:var(--muted)">Text and symbol, not colour alone.</span>
+        </div>
+        <div>
+          <h3>Input &amp; validation</h3>
+          <div class="field">
+            <label for="cb-abn">ABN</label>
+            <input id="cb-abn" inputmode="numeric" autocomplete="off" aria-describedby="cb-abn-msg" value="51 824 753 55">
+            <span id="cb-abn-msg" class="hint" aria-live="polite"></span>
+          </div>
+        </div>
+        <div>
+          <h3>Loading · empty · error</h3>
+          <div class="skel" aria-busy="true" aria-label="Loading requirements"><span style="width:90%"></span><span style="width:70%"></span></div>
+          <div class="state"><b>No requirements yet</b><span>Upload tender documents to extract requirements.</span></div>
+          <div class="state err-state"><b>Couldn't load comments</b><span>Check your connection and try again.</span></div>
+        </div>
+      </div>
+      <p class="note">Recreated examples, not the product's design system.</p>
+
+      <div class="sub">
+        <h3 class="hd">Closing the gap between design intent and product behaviour</h3>
+        <p>Working across design and frontend meant I could account for technical constraints throughout. A decision that looks simple in a static design gets harder once real data, application states, asynchronous operations and accessibility come in.</p>
+        <ol class="list" aria-label="Engineering considerations">
+          <li><span class="n mono">01</span><span><b>Component composition.</b> Reusable patterns with clear responsibilities.</span></li>
+          <li><span class="n mono">02</span><span><b>State management.</b> Representing meaningful states such as incomplete, processing and ready.</span></li>
+          <li><span class="n mono">03</span><span><b>Data-heavy interfaces.</b> Organising complex requirements so they stay easy to scan.</span></li>
+          <li><span class="n mono">04</span><span><b>Accessibility.</b> Semantic structure, descriptive labels, keyboard interaction and understandable status.</span></li>
+          <li><span class="n mono">05</span><span><b>Design-to-code consistency.</b> Keeping typography, spacing, colour and behaviour true to the design decisions.</span></li>
+        </ol>
+        <figure class="fig">
+          <button class="fig-media" type="button" style="aspect-ratio:1672/941" data-full="./images/tender/tender-06-frontend-engineering.jpg" data-title="Design to code" aria-label="Enlarge image: Design to code">
+            <img src="./images/tender/tender-06-frontend-engineering-960.jpg" srcset="./images/tender/tender-06-frontend-engineering-960.jpg 960w, ./images/tender/tender-06-frontend-engineering.jpg 1672w" sizes="(min-width:1000px) 900px, 100vw" alt="Frontend engineering flow: Design / Figma (colour, type and controls) to coded components to the product UI. Technologies React, TypeScript and SCSS; focus areas design tokens, reusable components, state management and accessible implementation." loading="lazy" decoding="async">
+            <span class="fig-zoom" aria-hidden="true">Enlarge ⤢</span>
+          </button>
+          <figcaption>Design → components → implementation.</figcaption>
+        </figure>
+        <ul class="chips" aria-label="Tools"><li>Figma</li><li>React</li><li>TypeScript</li><li>SCSS</li><li>AI-assisted development tools</li></ul>
+      </div>
+
+      <div class="sub">
+        <h3 class="hd">Helping prospective customers understand the product</h3>
+        <p>My work also went beyond the application. Market research and product evaluation shaped a communication direction that positioned the platform around the whole tendering lifecycle, summed up as <strong>Decided. Drafted. Delivered.</strong> The website work covered positioning, feature communication, pricing and onboarding clarity, responsive design, product demonstrations and acquisition paths. I also contributed to launch materials, including an animated walkthrough built with frontend and programmatic rendering techniques.</p>
+        <p class="note">The public site is at <a href="https://www.tenderassist.ai/" target="_blank" rel="noopener">tenderassist.ai ↗</a>. Website analytics and conversion figures are confidential.</p>
+      </div>
+
+      <div class="sub">
+        <h3 class="hd">Using AI without outsourcing judgement</h3>
+        <p>Claude and ChatGPT supported parts of my research, document analysis, design exploration and development. They were useful for examining complex requirements and exploring alternatives, but every suggestion still had to be checked against the evidence, the business requirements and the technical constraints. Commercial work also means respecting client confidentiality and organisational policy.</p>
+        <ol class="pipe p5" aria-label="My research-to-engineering process">
+          <li>Understand<small>AI may assist</small></li>
+          <li>Explore<small>AI may assist</small></li>
+          <li>Evaluate<small>Human verifies</small></li>
+          <li>Implement<small>AI may assist</small></li>
+          <li>Review<small>Human decides</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7 · Outcomes & evaluation -->
+    <section class="sec" id="outcomes" aria-labelledby="h-out">
+      <div class="sec-head">
+        <span class="mono kick">07 · Outcomes &amp; evaluation</span>
+        <h2 id="h-out">Connecting research, design and delivery</h2>
+      </div>
+      <p>The project let me contribute across most stages of product development:</p>
+      <ol class="list" aria-label="Contributions">
+        <li><span class="n mono">01</span><span>Tender workflow discovery and user-feedback analysis</span></li>
+        <li><span class="n mono">02</span><span>Research-informed experience and interaction design</span></li>
+        <li><span class="n mono">03</span><span>Drafting workspace refinement</span></li>
+        <li><span class="n mono">04</span><span>Knowledge-library interaction patterns</span></li>
+        <li><span class="n mono">05</span><span>Design system and reusable component development</span></li>
+        <li><span class="n mono">06</span><span>Frontend implementation</span></li>
+        <li><span class="n mono">07</span><span>Website strategy and product communication</span></li>
+      </ol>
+      <p class="note">I don't claim measured improvements in tender success, productivity, conversion or customer satisfaction. Those would need supporting data and permission to disclose it.</p>
+
+      <div class="sub">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><h3 class="hd">What I'd evaluate next</h3><span class="st st-fut">Proposed</span></div>
+        <p>Task-based research could test whether the patterns explored here work as intended:</p>
+        <ul class="list" aria-label="Proposed evaluation questions">
+          <li><span class="n mono">?</span><span>Do people understand the reasoning behind opportunity assessments?</span></li>
+          <li><span class="n mono">?</span><span>Do refinement controls make their scope clear?</span></li>
+          <li><span class="n mono">?</span><span>Is missing evidence easy to find and resolve?</span></li>
+          <li><span class="n mono">?</span><span>Is it clear which content needs manual review?</span></li>
+          <li><span class="n mono">?</span><span>Does readiness information support a confident submission decision?</span></li>
+        </ul>
+        <details class="more">
+          <summary>Potential measures</summary>
+          <div class="in"><ul class="chips"><li>Task completion</li><li>Comprehension</li><li>Time on task</li><li>Interaction errors</li><li>Recovery</li><li>Perceived control</li></ul></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 · Reflection -->
+    <section class="sec reflect" id="reflection" aria-labelledby="h-ref">
+      <span class="mono kick">08 · Reflection</span>
+      <h2 id="h-ref">Looking back</h2>
+      <p>Tender Assist confirmed something I'd seen before as a UX engineer: making a complex product easier to use takes more than simplifying its interface. The workflow, the information dependencies and the responsibilities underneath also have to make sense to the people using it.</p>
+      <p>The lesson I keep coming back to: AI assistance earns its place when it helps someone understand and finish their own work. When it adds uncertainty, it gets in the way.</p>
+    </section>
+
+  </article>
+</div>
+
+<nav class="pager" aria-label="More research and case studies">
+  <div class="pager-in">
+    <a href="./allplay.html"><span class="mono">← Previous · 02 Research</span><span class="t">AllPlay</span><small>Designing for a more inclusive world</small></a>
+    <a href="./conveyancing-platform.html"><span class="mono">Next · 04 Case study →</span><span class="t">Enterprise Conveyancing Platform</span><small>Making complexity usable</small></a>
+  </div>
+</nav>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Kalpani Nimeshika</span>
+  <span><a href="../index.html#cases">All case studies</a> · <a href="../index.html#contact">Get in touch</a></span>
+</footer>
+
+<dialog class="lb" aria-label="Enlarged image">
+  <div class="lb-bar"><span data-lb-caption></span><button type="button" data-lb-close aria-label="Close enlarged image">✕</button></div>
+  <img alt="">
+</dialog>
+
+<script src="./research.js"></script>
+<script src="./tender.js"></script>
+</body>
+</html>
